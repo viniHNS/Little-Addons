@@ -1,0 +1,157 @@
+{
+  "Buffs_XT15": [
+    {
+      "BuffType": "StaminaRate",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 300,
+      "Value": 3,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "QuantumTunnelling",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 20,
+      "Value": 0,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "MaxStamina",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 300,
+      "Value": 30,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "Antidote",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 120,
+      "Value": 0,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "WeightLimit",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 300,
+      "Value": 0.78,
+      "AbsoluteValue": false,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "HealthRate",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 30,
+      "Value": 20,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "SkillRate",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 300,
+      "Value": 20,
+      "AbsoluteValue": true,
+      "SkillName": "Endurance"
+    },
+    {
+      "BuffType": "SkillRate",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 300,
+      "Value": 20,
+      "AbsoluteValue": true,
+      "SkillName": "Strength"
+    },
+    {
+      "BuffType": "RemoveAllBloodLosses",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 180,
+      "Value": 0,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "BodyTemperature",
+      "Chance": 1,
+      "Delay": 1,
+      "Duration": 300,
+      "Value": -4,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "BodyTemperature",
+      "Chance": 1,
+      "Delay": 306,
+      "Duration": 550,
+      "Value": 6,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "SkillRate",
+      "Chance": 1,
+      "Delay": 306,
+      "Duration": 60,
+      "Value": -20,
+      "AbsoluteValue": true,
+      "SkillName": "Health"
+    },
+    {
+      "BuffType": "EnergyRate",
+      "Chance": 1,
+      "Delay": 306,
+      "Duration": 180,
+      "Value": -2,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "HydrationRate",
+      "Chance": 1,
+      "Delay": 120,
+      "Duration": 306,
+      "Value": -2,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "HandsTremor",
+      "Chance": 1,
+      "Delay": 306,
+      "Duration": 540,
+      "Value": 0,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "Pain",
+      "Chance": 1,
+      "Delay": 306,
+      "Duration": 540,
+      "Value": 0,
+      "AbsoluteValue": false,
+      "SkillName": ""
+    },
+    {
+      "BuffType": "QuantumTunnelling",
+      "Chance": 1,
+      "Delay": 306,
+      "Duration": 320,
+      "Value": 0,
+      "AbsoluteValue": true,
+      "SkillName": ""
+    }
+  ]
+}

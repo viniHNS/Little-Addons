@@ -1,0 +1,81 @@
+{
+  "670f033f5ab9e1780309db16": {
+    "itemTplToClone": "637b60c3b7afa97bfc3d7001",
+    "parentId": "5448f3a64bdc2d60728b456a",
+    "handbookParentId": "5b47574386f77428ca22b33a",
+    "handbookPriceRoubles": 326541,
+    "fleaPriceRoubles": 326541,
+    "overrideProperties": {
+      "Weight": 0.07,
+      "BackgroundColor": "orange",
+      "RarityPvE": "Superrare",
+      "ExaminedByDefault": false,
+      "LootExperience": 100,
+      "ExamineExperience": 100,
+      "CanSellOnRagfair": true,
+      "CanRequireOnRagfair": false,
+      "DiscardLimit": 2,
+      "medUseTime": 2,
+      "medEffectType": "duringUse",
+      "MaxHpResource": 0,
+      "hpResourceRate": 0,
+      "StimulatorBuffs": "Buffs_XT15",
+      "effects_damage": {
+        "Pain": {
+          "delay": 0,
+          "duration": 350,
+          "fadeOut": 20
+        },
+        "Fracture": {
+          "delay": 0,
+          "duration": 0,
+          "fadeOut": 0,
+          "healthPenaltyMin": 0,
+          "healthPenaltyMax": 0
+        },
+        "DestroyedPart": {
+          "delay": 0,
+          "duration": 0,
+          "fadeOut": 0,
+          "healthPenaltyMin": 62,
+          "healthPenaltyMax": 73
+        }
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "XT-15 \"Juggernaut\" stimulant injector",
+        "shortName": "XT-15",
+        "description": "The XT-15 \"Juggernaut\" is an ultra-experimental military stimulant developed in secret by TerraGroup as part of their cutting-edge bioenhancement projects. Designed to push human endurance and recovery to their absolute limits, the XT-15 provides extraordinary boosts in physical strength and rapid healing capabilities, making it invaluable in high-stakes combat scenarios. However, its potent effects come at a severe cost, with unpredictable side effects that can leave the user debilitated after the stimulant wears off.\n\nNote: The XT-15 is still in an experimental phase, and due to its extreme physiological toll, it is recommended only for emergency battlefield use."
+      },
+      "po": {
+        "name": "Injetor de estimulante XT-15 \"Juggernaut\"",
+        "shortName": "XT-15",
+        "description": "O XT-15 \"Juggernaut\" é um estimulante militar ultraexperimental desenvolvido em segredo pela TerraGroup como parte de seus projetos de ponta em bioaprimoramento. Projetado para levar a resistência e a recuperação humanas ao limite absoluto, o XT-15 proporciona ganhos extraordinários de força física e de cura acelerada, o que o torna inestimável em combates de alto risco. Porém, seus efeitos potentes cobram um preço severo, com efeitos colaterais imprevisíveis que podem deixar o usuário debilitado quando o estimulante passa.\n\nNota: o XT-15 ainda está em fase experimental e, devido ao seu custo fisiológico extremo, é recomendado apenas para uso emergencial em campo de batalha."
+      },
+      "ru": {
+        "name": "Стимулятор XT-15 \"Juggernaut\"",
+        "shortName": "XT-15",
+        "description": "XT-15 \"Juggernaut\" - сверхэкспериментальный военный стимулятор, втайне разработанный TerraGroup в рамках передовых проектов по биоусилению. Он создан, чтобы довести выносливость и восстановление человека до предела: XT-15 дает исключительный прирост физической силы и быструю регенерацию, что делает его незаменимым в боях с высокими ставками. Однако за мощный эффект приходится дорого платить: непредсказуемые побочные эффекты могут оставить пользователя обессиленным после окончания действия стимулятора.\n\nПримечание: XT-15 все еще находится на экспериментальной стадии, и из-за крайней нагрузки на организм его рекомендуется применять только в экстренных случаях на поле боя."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "54cb57776803fa99248b456e": {
+        "670f033f5ab9e1780309db16": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": false,
+            "stackObjectsCount": 6
+          },
+          "barters": [
+            {
+              "count": 245685,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

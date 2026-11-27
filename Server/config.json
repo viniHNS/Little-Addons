@@ -1,0 +1,15 @@
+{
+  "debug": false,
+  "vector9x19FireRate": true,
+  "vector9x19Rpm": 1100,
+  "revolversNoDoubleActionPenalty": true,
+  "rpdMuzzleDevices": true,
+  "pkmMuzzleDevices": true,
+  "kedrMuzzleDevices": true,
+  "alphaDogSights": true,
+  "ammoStackSizes": {
+    ".50 Beowulf": 30,
+    ".458 SOCOM": 30,
+    "10mm Auto": 50
+  }
+}

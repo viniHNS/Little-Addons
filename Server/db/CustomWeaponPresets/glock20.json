@@ -1,0 +1,55 @@
+{
+  "e6301446c6d5fc6cb8266cbc": {
+    "_id": "e6301446c6d5fc6cb8266cbc",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Glock 20 Standard",
+    "_encyclopedia": "ad9abb69f303902dc7695c5d",
+    "_parent": "0f1b16cfb8aa87a4a54f6240",
+    "_items": [
+      {
+        "_id": "0f1b16cfb8aa87a4a54f6240",
+        "_tpl": "ad9abb69f303902dc7695c5d",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "035efe85ad25fc6b1ea421a1",
+        "_tpl": "568f25afd738ff15ee7568ba",
+        "parentId": "0f1b16cfb8aa87a4a54f6240",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "ba25b5db0d98a406a56cb2aa",
+        "_tpl": "f47a0076ee215e081179cab8",
+        "parentId": "0f1b16cfb8aa87a4a54f6240",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "3c2ea4e76818866022b8f258",
+        "_tpl": "d47525fc1329fbc891449f6d",
+        "parentId": "0f1b16cfb8aa87a4a54f6240",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "212deb95c149c70f30bad5cc",
+        "_tpl": "5a6f5d528dc32e00094b97d9",
+        "parentId": "ba25b5db0d98a406a56cb2aa",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "937c573a18326326f0ca2d80",
+        "_tpl": "5a6f58f68dc32e000a311390",
+        "parentId": "ba25b5db0d98a406a56cb2aa",
+        "slotId": "mod_sight_front"
+      }
+    ]
+  }
+}

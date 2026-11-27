@@ -1,0 +1,402 @@
+{
+  "6643ed867ca1c85e01d78c4a": {
+    "itemTplToClone": "55d4887d4bdc2d962f8b4570",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 1900,
+    "fleaPriceRoubles": 9800,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_stanag_colt_ar15_127x42_10.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "3b2434153728e6367397d36a",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "6643ed867ca1c85e01d78c4a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643eb33e6a42c5684471906",
+                  "6642b6b15d80dec030dafa7a",
+                  "6643ea180814e77a3a18db58",
+                  "fc7c51363636fe14217914ed",
+                  "c12322bf716a13dac69a45d7",
+                  "0cd973a3253f183b1c0b42bf",
+                  "5472cda055fbde487e98e491",
+                  "8db573eed8c91a46b9bed038",
+                  "a11c63c7684f4ab34ce64a6c",
+                  "2aafbab46b6f3d4f3af86059",
+                  "8e786e929266b687d3d128fc",
+                  "05ab1a70728b08fb84aa00fd",
+                  "c5c8f1df6359264c06c380d4"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.125,
+      "ExaminedByDefault": true
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 .50 Beowulf/.458 SOCOM Colt STANAG 10-round magazine",
+        "shortName": "Beo 10",
+        "description": "A standard 30-round STANAG body with a follower for .50 Beowulf and .458 SOCOM. Big-bore .50 Beowulf and .458 SOCOM cartridges feed in a single column, so the same body holds about a third of the 5.56 count."
+      },
+      "po": {
+        "name": "Carregador STANAG Colt de 10 munições .50 Beowulf/.458 SOCOM para AR-15",
+        "shortName": "Beo 10",
+        "description": "Um corpo STANAG padrão de 30 com mesa para .50 Beowulf e .458 SOCOM. Os cartuchos de grosso calibre .50 Beowulf e .458 SOCOM são alimentados em fila única, então o mesmo corpo leva cerca de um terço da quantidade de 5,56."
+      },
+      "ru": {
+        "name": "Магазин Colt \"STANAG\" на 10 патронов .50 Beowulf/.458 SOCOM для AR-15",
+        "shortName": "Beo 10",
+        "description": "Стандартный корпус STANAG на 30 патронов с подавателем под .50 Beowulf и .458 SOCOM. Крупнокалиберные патроны .50 Beowulf и .458 SOCOM подаются в один ряд, поэтому в том же корпусе помещается около трети от количества патронов 5.56."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "6643ed867ca1c85e01d78c4a": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 2399,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6fd2e50debfc30559f949367": {
+    "itemTplToClone": "5aaa5e60e5b5b000140293d6",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 1500,
+    "fleaPriceRoubles": 4200,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_stanag_magpul_pmag_gen_m3_127x42_4.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "97ac311121f40591d4a877c0",
+          "_max_count": 4,
+          "_name": "cartridges",
+          "_parent": "6fd2e50debfc30559f949367",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643eb33e6a42c5684471906",
+                  "6642b6b15d80dec030dafa7a",
+                  "6643ea180814e77a3a18db58",
+                  "fc7c51363636fe14217914ed",
+                  "c12322bf716a13dac69a45d7",
+                  "0cd973a3253f183b1c0b42bf",
+                  "5472cda055fbde487e98e491",
+                  "8db573eed8c91a46b9bed038",
+                  "a11c63c7684f4ab34ce64a6c",
+                  "2aafbab46b6f3d4f3af86059",
+                  "8e786e929266b687d3d128fc",
+                  "05ab1a70728b08fb84aa00fd",
+                  "c5c8f1df6359264c06c380d4"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.125,
+      "ExaminedByDefault": true
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 .50 Beowulf/.458 SOCOM Magpul PMAG 10 GEN M3 4-round magazine",
+        "shortName": "PMAG 4",
+        "description": "The PMAG 10 GEN M3 body with a follower for .50 Beowulf and .458 SOCOM. Big-bore .50 Beowulf and .458 SOCOM cartridges feed in a single column, so the same body holds about a third of the 5.56 count."
+      },
+      "po": {
+        "name": "Carregador Magpul PMAG 10 GEN M3 de 4 munições .50 Beowulf/.458 SOCOM para AR-15",
+        "shortName": "PMAG 4",
+        "description": "O corpo do PMAG 10 GEN M3 com mesa para .50 Beowulf e .458 SOCOM. Os cartuchos de grosso calibre .50 Beowulf e .458 SOCOM são alimentados em fila única, então o mesmo corpo leva cerca de um terço da quantidade de 5,56."
+      },
+      "ru": {
+        "name": "Магазин Magpul \"PMAG 10 GEN M3\" на 4 патрона .50 Beowulf/.458 SOCOM для AR-15",
+        "shortName": "PMAG 4",
+        "description": "Корпус PMAG 10 GEN M3 с подавателем под .50 Beowulf и .458 SOCOM. Крупнокалиберные патроны .50 Beowulf и .458 SOCOM подаются в один ряд, поэтому в том же корпусе помещается около трети от количества патронов 5.56."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "f9b745c91234af73c292bd9d": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "69876296da327f8f9053ba8c": {
+    "itemTplToClone": "5448c1d04bdc2dff2f8b4569",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 2100,
+    "fleaPriceRoubles": 5600,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_stanag_magpul_pmag_gen_m3_127x42_7.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "0c68b21d98076b003cea4bd4",
+          "_max_count": 7,
+          "_name": "cartridges",
+          "_parent": "69876296da327f8f9053ba8c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643eb33e6a42c5684471906",
+                  "6642b6b15d80dec030dafa7a",
+                  "6643ea180814e77a3a18db58",
+                  "fc7c51363636fe14217914ed",
+                  "c12322bf716a13dac69a45d7",
+                  "0cd973a3253f183b1c0b42bf",
+                  "5472cda055fbde487e98e491",
+                  "8db573eed8c91a46b9bed038",
+                  "a11c63c7684f4ab34ce64a6c",
+                  "2aafbab46b6f3d4f3af86059",
+                  "8e786e929266b687d3d128fc",
+                  "05ab1a70728b08fb84aa00fd",
+                  "c5c8f1df6359264c06c380d4"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.13,
+      "ExaminedByDefault": true
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 .50 Beowulf/.458 SOCOM Magpul PMAG 20 GEN M3 7-round magazine",
+        "shortName": "PMAG 7",
+        "description": "The PMAG 20 GEN M3 body with a follower for .50 Beowulf and .458 SOCOM. Big-bore .50 Beowulf and .458 SOCOM cartridges feed in a single column, so the same body holds about a third of the 5.56 count."
+      },
+      "po": {
+        "name": "Carregador Magpul PMAG 20 GEN M3 de 7 munições .50 Beowulf/.458 SOCOM para AR-15",
+        "shortName": "PMAG 7",
+        "description": "O corpo do PMAG 20 GEN M3 com mesa para .50 Beowulf e .458 SOCOM. Os cartuchos de grosso calibre .50 Beowulf e .458 SOCOM são alimentados em fila única, então o mesmo corpo leva cerca de um terço da quantidade de 5,56."
+      },
+      "ru": {
+        "name": "Магазин Magpul \"PMAG 20 GEN M3\" на 7 патронов .50 Beowulf/.458 SOCOM для AR-15",
+        "shortName": "PMAG 7",
+        "description": "Корпус PMAG 20 GEN M3 с подавателем под .50 Beowulf и .458 SOCOM. Крупнокалиберные патроны .50 Beowulf и .458 SOCOM подаются в один ряд, поэтому в том же корпусе помещается около трети от количества патронов 5.56."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "2c27565b530d4e9a22c6da48": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 2600,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "4017bc3d0b5139b30e56f68e": {
+    "itemTplToClone": "5aaa5dfee5b5b000140293d3",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 2400,
+    "fleaPriceRoubles": 11500,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_stanag_magpul_pmag_gen_m3_127x42_10.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "a5b1315b51d3334019d4eec0",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "4017bc3d0b5139b30e56f68e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643eb33e6a42c5684471906",
+                  "6642b6b15d80dec030dafa7a",
+                  "6643ea180814e77a3a18db58",
+                  "fc7c51363636fe14217914ed",
+                  "c12322bf716a13dac69a45d7",
+                  "0cd973a3253f183b1c0b42bf",
+                  "5472cda055fbde487e98e491",
+                  "8db573eed8c91a46b9bed038",
+                  "a11c63c7684f4ab34ce64a6c",
+                  "2aafbab46b6f3d4f3af86059",
+                  "8e786e929266b687d3d128fc",
+                  "05ab1a70728b08fb84aa00fd",
+                  "c5c8f1df6359264c06c380d4"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.145,
+      "ExaminedByDefault": true
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 .50 Beowulf/.458 SOCOM Magpul PMAG 30 GEN M3 10-round magazine",
+        "shortName": "PMAG 10",
+        "description": "The PMAG 30 GEN M3 body with a follower for .50 Beowulf and .458 SOCOM. Big-bore .50 Beowulf and .458 SOCOM cartridges feed in a single column, so the same body holds about a third of the 5.56 count."
+      },
+      "po": {
+        "name": "Carregador Magpul PMAG 30 GEN M3 de 10 munições .50 Beowulf/.458 SOCOM para AR-15",
+        "shortName": "PMAG 10",
+        "description": "O corpo do PMAG 30 GEN M3 com mesa para .50 Beowulf e .458 SOCOM. Os cartuchos de grosso calibre .50 Beowulf e .458 SOCOM são alimentados em fila única, então o mesmo corpo leva cerca de um terço da quantidade de 5,56."
+      },
+      "ru": {
+        "name": "Магазин Magpul \"PMAG 30 GEN M3\" на 10 патронов .50 Beowulf/.458 SOCOM для AR-15",
+        "shortName": "PMAG 10",
+        "description": "Корпус PMAG 30 GEN M3 с подавателем под .50 Beowulf и .458 SOCOM. Крупнокалиберные патроны .50 Beowulf и .458 SOCOM подаются в один ряд, поэтому в том же корпусе помещается около трети от количества патронов 5.56."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "564b86a7f2c0768be1789860": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 2900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "fa59b893e92f36cb365399aa": {
+    "itemTplToClone": "544a378f4bdc2d30388b4567",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 4600,
+    "fleaPriceRoubles": 16500,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_stanag_magpul_pmag_gen_m3_127x42_13.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "78951224c109c31b536bf7c5",
+          "_max_count": 13,
+          "_name": "cartridges",
+          "_parent": "fa59b893e92f36cb365399aa",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643eb33e6a42c5684471906",
+                  "6642b6b15d80dec030dafa7a",
+                  "6643ea180814e77a3a18db58",
+                  "fc7c51363636fe14217914ed",
+                  "c12322bf716a13dac69a45d7",
+                  "0cd973a3253f183b1c0b42bf",
+                  "5472cda055fbde487e98e491",
+                  "8db573eed8c91a46b9bed038",
+                  "a11c63c7684f4ab34ce64a6c",
+                  "2aafbab46b6f3d4f3af86059",
+                  "8e786e929266b687d3d128fc",
+                  "05ab1a70728b08fb84aa00fd",
+                  "c5c8f1df6359264c06c380d4"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.21,
+      "ExaminedByDefault": true
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 .50 Beowulf/.458 SOCOM Magpul PMAG 40 GEN M3 13-round magazine",
+        "shortName": "PMAG 13",
+        "description": "The PMAG 40 GEN M3 body with a follower for .50 Beowulf and .458 SOCOM. Big-bore .50 Beowulf and .458 SOCOM cartridges feed in a single column, so the same body holds about a third of the 5.56 count."
+      },
+      "po": {
+        "name": "Carregador Magpul PMAG 40 GEN M3 de 13 munições .50 Beowulf/.458 SOCOM para AR-15",
+        "shortName": "PMAG 13",
+        "description": "O corpo do PMAG 40 GEN M3 com mesa para .50 Beowulf e .458 SOCOM. Os cartuchos de grosso calibre .50 Beowulf e .458 SOCOM são alimentados em fila única, então o mesmo corpo leva cerca de um terço da quantidade de 5,56."
+      },
+      "ru": {
+        "name": "Магазин Magpul \"PMAG 40 GEN M3\" на 13 патронов .50 Beowulf/.458 SOCOM для AR-15",
+        "shortName": "PMAG 13",
+        "description": "Корпус PMAG 40 GEN M3 с подавателем под .50 Beowulf и .458 SOCOM. Крупнокалиберные патроны .50 Beowulf и .458 SOCOM подаются в один ряд, поэтому в том же корпусе помещается около трети от количества патронов 5.56."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "7cdf6591be713226e2903236": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 5200,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

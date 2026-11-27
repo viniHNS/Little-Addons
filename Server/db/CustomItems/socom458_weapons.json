@@ -1,0 +1,496 @@
+{
+  "15077765fd2d6580f885c6c0": {
+    "itemTplToClone": "5447a9cd4bdc2dbd208b4567",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "handbookPriceRoubles": 20500,
+    "fleaPriceRoubles": 43000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "weapon_rra_lar458_1163x40_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber1163x40",
+      "defAmmo": "8db573eed8c91a46b9bed038",
+      "defMagType": "6643ed867ca1c85e01d78c4a",
+      "Chambers": [
+        {
+          "_id": "67c090bfcdfdea92ed229f54",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "15077765fd2d6580f885c6c0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "8db573eed8c91a46b9bed038",
+                  "a11c63c7684f4ab34ce64a6c",
+                  "2aafbab46b6f3d4f3af86059",
+                  "8e786e929266b687d3d128fc",
+                  "05ab1a70728b08fb84aa00fd",
+                  "c5c8f1df6359264c06c380d4"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "4f71f503fc95fd5ab92e130a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "15077765fd2d6580f885c6c0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0e2ff6d174af02a1659d4a",
+                  "5a33e75ac4a2826c6e06d759",
+                  "55d4b9964bdc2d1d4e8b456e",
+                  "571659bb2459771fb2755a12",
+                  "602e71bd53a60014f9705bfa",
+                  "6113c3586c780c1e710c90bc",
+                  "6113cc78d3a39d50044c065a",
+                  "6113cce3d92c473c770200c7",
+                  "5cc9bcaed7f00c011c04e179",
+                  "5bb20e18d4351e00320205d5",
+                  "5bb20e0ed4351e3bac1212dc",
+                  "6193dcd0f8ee7e52e4210a28",
+                  "5d025cc1d7ad1a53845279ef",
+                  "5c6d7b3d2e221600114c9b7d",
+                  "57c55efc2459772d2c6271e7",
+                  "57af48872459771f0b2ebf11",
+                  "57c55f092459772d291a8463",
+                  "57c55f112459772d28133310",
+                  "57c55f172459772d27602381",
+                  "5a339805c4a2826c6e06d73d",
+                  "55802f5d4bdc2dac148b458f",
+                  "5d15cf3bd7ad1a67e71518b2",
+                  "59db3a1d86f77429e05b4e92",
+                  "5fbcbd6c187fea44d52eda14",
+                  "59db3acc86f7742a2c4ab912",
+                  "59db3b0886f77429d72fb895",
+                  "615d8faecabb9b7ad90f4d5d",
+                  "5b07db875acfc40dc528a5f6",
+                  "63f5feead259b42f0b4d6d0f",
+                  "652911675ae2ae97b80fdf3c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "90a23d32dae42e5c91d83e79",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "15077765fd2d6580f885c6c0",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "6643ed867ca1c85e01d78c4a",
+                  "6fd2e50debfc30559f949367",
+                  "69876296da327f8f9053ba8c",
+                  "4017bc3d0b5139b30e56f68e",
+                  "fa59b893e92f36cb365399aa"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "3d5ee26883641cfefea08aac",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "15077765fd2d6580f885c6c0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "56bb41c8c480dbf6f8daf916",
+                  "553cc5581b726b970be6ca40"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "83f83bda09586645c7646748",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "15077765fd2d6580f885c6c0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a33ca0fc4a282000d72292f",
+                  "5c0faeddd174af02a962601f",
+                  "5649be884bdc2d79388b4577",
+                  "5d120a10d7ad1a4e1026ba85",
+                  "5b0800175acfc400153aebd4",
+                  "5947e98b86f774778f1448bc",
+                  "5947eab886f77475961d96c5",
+                  "602e3f1254072b51b239f713",
+                  "5c793fb92e221644f31bfb64",
+                  "5c793fc42e221600114ca25d",
+                  "591aef7986f774139d495f03",
+                  "591af10186f774139d495f0e",
+                  "627254cc9c563e6e442c398f",
+                  "638de3603a1a4031d8260b8c",
+                  "6761777a1f08ed5e8800b7ac"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "79a8ac5ff41d47b5e4edff0d",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "15077765fd2d6580f885c6c0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0faf68d174af02a96260b8",
+                  "56ea7165d2720b6e518b4583",
+                  "55d44fd14bdc2d962f8b456e",
+                  "5ea16d4d5aad6446a939753d",
+                  "5bb20dbcd4351e44f824c04e",
+                  "6033749e88382f4fab3fd2c5",
+                  "5b2240bf5acfc40dc528af69",
+                  "5d44334ba4b9362b346d1948",
+                  "5f633ff5c444ce7e3c30a006",
+                  "651bf5617b3b552ef6712cb7",
+                  "6895bf08e2d16810ba0bf43e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "2fd102b0e38671e043208fac",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge_001",
+          "_parent": "15077765fd2d6580f885c6c0",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "675307301f7c19a9780f2668"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "Velocity": 0,
+      "HeatFactorByShot": 1.6,
+      "RarityPvE": "Superrare",
+      "Weight": 0.7,
+      "Ergonomics": 42,
+      "RecoilForceUp": 198,
+      "RecoilForceBack": 505,
+      "RecolDispersion": 15,
+      "CameraSnap": 3.4,
+      "bFirerate": 750,
+      "CenterOfImpact": 0.01,
+      "DurabilityBurnRatio": 1.2
+    },
+    "locales": {
+      "en": {
+        "name": "Rock River Arms LAR-15M .458 SOCOM assault rifle",
+        "shortName": "LAR-458",
+        "description": "The Rock River Arms LAR-458 Tactical Carbine, built in Colona, Illinois, on the forged LAR-15M lower: a direct impingement AR-15 with a forged A4 upper (forward assist and dust cover, the ejection port enlarged for the big case and .458 SOCOM engraved above it) and a 16 inch chrome-moly bull barrel with a 1:14 twist. The factory rifle is semi-automatic only; this one has a selector with full auto. It fires every .458 SOCOM load and takes every AR-15 pistol grip, stock and charging handle and the single-stack big-bore magazines shared with the .50 Beowulf."
+      },
+      "po": {
+        "name": "Fuzil de assalto Rock River Arms LAR-15M .458 SOCOM",
+        "shortName": "LAR-458",
+        "description": "A LAR-458 Tactical Carbine da Rock River Arms, feita em Colona, Illinois, sobre o lower forjado LAR-15M: um AR-15 de impacto direto de gás com upper A4 forjado (forward assist e tampa da janela, janela de ejeção ampliada para o estojo grande e .458 SOCOM gravado acima dela) e cano bull de 16 polegadas em aço cromo-molibdênio, passo 1:14. A de fábrica é só semiautomática; esta tem seletor com automático. Dispara todas as cargas de .458 SOCOM e aceita todo punho, coronha e alavanca de manejo de AR-15 e os carregadores de fila única de grosso calibre compartilhados com o .50 Beowulf."
+      },
+      "ru": {
+        "name": "Штурмовая винтовка Rock River Arms LAR-15M .458 SOCOM",
+        "shortName": "LAR-458",
+        "description": "Rock River Arms LAR-458 Tactical Carbine, собранный в Колоне, штат Иллинойс, на кованом нижнем ресивере LAR-15M: AR-15 с прямым отводом газов, с кованым верхним ресивером A4 (форвард-ассист и крышка окна выброса, окно выброса расширено под крупную гильзу, над ним выгравировано .458 SOCOM) и 16-дюймовым тяжелым стволом из хромомолибденовой стали с шагом нарезов 1:14. Заводская винтовка стреляет только одиночными; в этой есть переводчик режимов с автоматическим огнем. Стреляет всеми патронами .458 SOCOM и подходит ко всем пистолетным рукояткам, прикладам и рукояткам заряжания AR-15, а также к однорядным магазинам для крупных калибров, общим с .50 Beowulf."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoTraders": false
+  },
+  "a781a537d0012607adc4858b": {
+    "itemTplToClone": "5447a9cd4bdc2dbd208b4567",
+    "parentId": "5447b5f14bdc2d61278b4567",
+    "handbookParentId": "5b5f78fc86f77409407a7f90",
+    "handbookPriceRoubles": 29000,
+    "fleaPriceRoubles": 61000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "weapon_wilson_recon_tactical_1163x40_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber1163x40",
+      "defAmmo": "8db573eed8c91a46b9bed038",
+      "defMagType": "6643ed867ca1c85e01d78c4a",
+      "Chambers": [
+        {
+          "_id": "7a0da51988d99c4471b39b02",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "a781a537d0012607adc4858b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "8db573eed8c91a46b9bed038",
+                  "a11c63c7684f4ab34ce64a6c",
+                  "2aafbab46b6f3d4f3af86059",
+                  "8e786e929266b687d3d128fc",
+                  "05ab1a70728b08fb84aa00fd",
+                  "c5c8f1df6359264c06c380d4"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "68bf0a92bb965790f9dca6fa",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "a781a537d0012607adc4858b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0e2ff6d174af02a1659d4a",
+                  "5a33e75ac4a2826c6e06d759",
+                  "55d4b9964bdc2d1d4e8b456e",
+                  "571659bb2459771fb2755a12",
+                  "602e71bd53a60014f9705bfa",
+                  "6113c3586c780c1e710c90bc",
+                  "6113cc78d3a39d50044c065a",
+                  "6113cce3d92c473c770200c7",
+                  "5cc9bcaed7f00c011c04e179",
+                  "5bb20e18d4351e00320205d5",
+                  "5bb20e0ed4351e3bac1212dc",
+                  "6193dcd0f8ee7e52e4210a28",
+                  "5d025cc1d7ad1a53845279ef",
+                  "5c6d7b3d2e221600114c9b7d",
+                  "57c55efc2459772d2c6271e7",
+                  "57af48872459771f0b2ebf11",
+                  "57c55f092459772d291a8463",
+                  "57c55f112459772d28133310",
+                  "57c55f172459772d27602381",
+                  "5a339805c4a2826c6e06d73d",
+                  "55802f5d4bdc2dac148b458f",
+                  "5d15cf3bd7ad1a67e71518b2",
+                  "59db3a1d86f77429e05b4e92",
+                  "5fbcbd6c187fea44d52eda14",
+                  "59db3acc86f7742a2c4ab912",
+                  "59db3b0886f77429d72fb895",
+                  "615d8faecabb9b7ad90f4d5d",
+                  "5b07db875acfc40dc528a5f6",
+                  "63f5feead259b42f0b4d6d0f",
+                  "652911675ae2ae97b80fdf3c"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "4f19e90667c62b2c0a5c1346",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "a781a537d0012607adc4858b",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "6643ed867ca1c85e01d78c4a",
+                  "6fd2e50debfc30559f949367",
+                  "69876296da327f8f9053ba8c",
+                  "4017bc3d0b5139b30e56f68e",
+                  "fa59b893e92f36cb365399aa"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "84ca4ba53d3162bc3d85676e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "a781a537d0012607adc4858b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "56bb41c8c480dbf6f8daf916",
+                  "553cc5581b726b970be6ca40"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "636b4c5684214bfaf21c01e9",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "a781a537d0012607adc4858b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a33ca0fc4a282000d72292f",
+                  "5c0faeddd174af02a962601f",
+                  "5649be884bdc2d79388b4577",
+                  "5d120a10d7ad1a4e1026ba85",
+                  "5b0800175acfc400153aebd4",
+                  "5947e98b86f774778f1448bc",
+                  "5947eab886f77475961d96c5",
+                  "602e3f1254072b51b239f713",
+                  "5c793fb92e221644f31bfb64",
+                  "5c793fc42e221600114ca25d",
+                  "591aef7986f774139d495f03",
+                  "591af10186f774139d495f0e",
+                  "627254cc9c563e6e442c398f",
+                  "638de3603a1a4031d8260b8c",
+                  "6761777a1f08ed5e8800b7ac"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "af0cc604068a74823282cc6c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge",
+          "_parent": "a781a537d0012607adc4858b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0faf68d174af02a96260b8",
+                  "56ea7165d2720b6e518b4583",
+                  "55d44fd14bdc2d962f8b456e",
+                  "5ea16d4d5aad6446a939753d",
+                  "5bb20dbcd4351e44f824c04e",
+                  "6033749e88382f4fab3fd2c5",
+                  "5b2240bf5acfc40dc528af69",
+                  "5d44334ba4b9362b346d1948",
+                  "5f633ff5c444ce7e3c30a006",
+                  "651bf5617b3b552ef6712cb7",
+                  "6895bf08e2d16810ba0bf43e"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "7c6a0cdcf6a3b80b11663c9b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_charge_001",
+          "_parent": "a781a537d0012607adc4858b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "675307301f7c19a9780f2668"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "Velocity": 0,
+      "HeatFactorByShot": 1.6,
+      "RarityPvE": "Superrare",
+      "Weight": 0.66,
+      "Ergonomics": 50,
+      "RecoilForceUp": 212,
+      "RecoilForceBack": 535,
+      "RecolDispersion": 14,
+      "CameraSnap": 3.4,
+      "bFirerate": 750,
+      "CenterOfImpact": 0.01,
+      "DurabilityBurnRatio": 1.25
+    },
+    "locales": {
+      "en": {
+        "name": "Wilson Combat Recon Tactical .458 SOCOM assault rifle",
+        "shortName": "Recon .458",
+        "description": "The Wilson Combat Recon Tactical in .458 SOCOM, built in Berryville, Arkansas: an AR-15 on Wilson billet receivers in Armor-Tuff finish (lower marked WC-15 CAL. MULTI, upper without forward assist), with a 16 inch match grade 416R stainless barrel, a carbine-length gas system and the Wilson Q-Comp. Lighter and more accurate than most big-bore ARs, with a sharper kick. The factory rifle is semi-automatic only; this one has a selector with full auto. It fires every .458 SOCOM load and takes every AR-15 pistol grip, stock and charging handle and the single-stack big-bore magazines shared with the .50 Beowulf."
+      },
+      "po": {
+        "name": "Fuzil de assalto Wilson Combat Recon Tactical .458 SOCOM",
+        "shortName": "Recon .458",
+        "description": "O Wilson Combat Recon Tactical em .458 SOCOM, feito em Berryville, Arkansas: um AR-15 sobre receptores billet da Wilson com acabamento Armor-Tuff (lower gravado WC-15 CAL. MULTI, upper sem forward assist), cano match de 16 polegadas em inox 416R, sistema de gás carbine e o Q-Comp da Wilson. Mais leve e mais preciso que a maioria dos AR de grosso calibre, com um coice mais seco. O de fábrica é só semiautomático; este tem seletor com automático. Dispara todas as cargas de .458 SOCOM e aceita todo punho, coronha e alavanca de manejo de AR-15 e os carregadores de fila única de grosso calibre compartilhados com o .50 Beowulf."
+      },
+      "ru": {
+        "name": "Штурмовая винтовка Wilson Combat Recon Tactical .458 SOCOM",
+        "shortName": "Recon .458",
+        "description": "Wilson Combat Recon Tactical под .458 SOCOM, собранный в Берривилле, штат Арканзас: AR-15 на фрезерованных ресиверах Wilson с покрытием Armor-Tuff (нижний с маркировкой WC-15 CAL. MULTI, верхний без форвард-ассиста), с 16-дюймовым стволом match-класса из нержавеющей стали 416R, газовой системой карабинной длины и компенсатором Wilson Q-Comp. Легче и точнее большинства крупнокалиберных AR, но с более резкой отдачей. Заводская винтовка стреляет только одиночными; в этой есть переводчик режимов с автоматическим огнем. Стреляет всеми патронами .458 SOCOM и подходит ко всем пистолетным рукояткам, прикладам и рукояткам заряжания AR-15, а также к однорядным магазинам для крупных калибров, общим с .50 Beowulf."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoTraders": false
+  }
+}

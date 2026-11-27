@@ -1,0 +1,860 @@
+{
+  "56bb41c8c480dbf6f8daf916": {
+    "itemTplToClone": "55d355e64bdc2d962f8b4569",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "handbookPriceRoubles": 28000,
+    "fleaPriceRoubles": 36000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "reciever_ar15_rra_lar458_1163x40.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.45,
+      "Slots": [
+        {
+          "_id": "ba4c6d33e36099a9bfb6d7ea",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "56bb41c8c480dbf6f8daf916",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57ac965c24597706be5f975c",
+                  "57aca93d2459771f2c7e26db",
+                  "544a3f024bdc2d1d388b4568",
+                  "544a3a774bdc2d3a388b4567",
+                  "5d2dc3e548f035404a1a4798",
+                  "57adff4f24597737f373b6e6",
+                  "5c0517910db83400232ffee5",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5dfe6104585a0c3e995c7b82",
+                  "544a3d0a4bdc2d1b388b4567",
+                  "5d1b5e94d7ad1a2b865a96b0",
+                  "609bab8b455afd752b2e6138",
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "5b3b6dc75acfc47a8773fb1e",
+                  "615d8d878004cc50514c3233",
+                  "5b2389515acfc4771e1be0c0",
+                  "577d128124597739d65d0e56",
+                  "618b9643526131765025ab35",
+                  "618bab21526131765025ab3f",
+                  "5c86592b2e2216000e69e77c",
+                  "5a37ca54c4a282000d72296a",
+                  "5d0a29fed7ad1a002769ad08",
+                  "5c064c400db834001d23f468",
+                  "58d2664f86f7747fec5834f6",
+                  "57c69dd424597774c03b7bbc",
+                  "5b3b99265acfc4704b4a1afb",
+                  "5aa66a9be5b5b0214e506e89",
+                  "5aa66c72e5b5b00016327c93",
+                  "5c1cdd302e221602b3137250",
+                  "61714b2467085e45ef140b2c",
+                  "6171407e50224f204c1da3c5",
+                  "61713cc4d8e3106d9806c109",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "59db7eed86f77461f8380365",
+                  "5a1ead28fcdbcb001912fa9f",
+                  "5dff77c759400025ea5150cf",
+                  "626bb8532c923541184624b4",
+                  "62811f461d5df4475f46a332",
+                  "63fc449f5bd61c6cf3784a88",
+                  "6477772ea8a38bb2050ed4db",
+                  "6478641c19d732620e045e17",
+                  "64785e7c19d732620e045e15",
+                  "65392f611406374f82152ba5",
+                  "653931da5db71d30ab1d6296",
+                  "655f13e0a246670fb0373245",
+                  "6567e751a715f85433025998",
+                  "6761759e7ee06333f108bf86",
+                  "67641a851b2899700609901a",
+                  "68a5ab09c44fa287ba0a97b5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "907ca168d7415a0ecb2b5fc1",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "56bb41c8c480dbf6f8daf916",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a05b383d8c695bea6fdbce05",
+                  "11ee614d06158570bc2064cd"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "41a5d6fe37c5e2a48ddcba4a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "56bb41c8c480dbf6f8daf916",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0e2f5cd174af02a012cfc9",
+                  "619b5db699fb192e7430664f",
+                  "5b2cfa535acfc432ff4db7a0",
+                  "5ae30db85acfc408fb139a05",
+                  "5c9a25172e2216000f20314e",
+                  "55f84c3c4bdc2d5f408b4576",
+                  "588b56d02459771481110ae2",
+                  "5c9a26332e2216001219ea70",
+                  "5ea16ada09aa976f2e7a51be",
+                  "5ea16acdfadf1d18c87b0784",
+                  "55d459824bdc2d892f8b4573",
+                  "5d122e7bd7ad1a07102d6d7f",
+                  "5d123102d7ad1a004e475fe5",
+                  "5d4405f0a4b9361e6a4e6bd9",
+                  "5c78f2792e221600106f4683",
+                  "5c78f26f2e221601da3581d1",
+                  "5c78f2492e221600114c9f04",
+                  "5c78f2612e221600114c9f0d",
+                  "6034e3e20ddce744014cb878",
+                  "6034e3d953a60014f970617b",
+                  "6034e3cb0ddce744014cb870",
+                  "5c6d5d8b2e221644fc630b39",
+                  "5d00e0cbd7ad1a6c6566a42d",
+                  "5d00f63bd7ad1a59283b1c1e",
+                  "6087e0336d0bd7580617bb7a",
+                  "595cfa8b86f77427437e845b",
+                  "595cf16b86f77427440c32e2",
+                  "63888bbd28e5cc32cc09d2b6",
+                  "63f4ba71f31d4a33b87bd046",
+                  "640b20359ab20e15ee445fa9",
+                  "647de824196bf69818044c93",
+                  "6895bd19d55f0ebf6a0c0306",
+                  "68a5dc0c2cd64a8b58023b87",
+                  "68a7000d7708ac5120060527",
+                  "68a6fff085a17dc1cb008066",
+                  "6643ed70bf869eb9f52881eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "1562b0f8889825bf810aec2e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "56bb41c8c480dbf6f8daf916",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5bb20e49d4351e3bac1212de",
+                  "5ba26b17d4351e00367f9bdd",
+                  "5dfa3d7ac41b2312ea33362a",
+                  "5c1780312e221602b66cc189",
+                  "5fb6564947ce63734e3fa1da",
+                  "5bc09a18d4351e003562b68e",
+                  "5c18b9192e2216398b5a8104",
+                  "5fc0fa957283c4046c58147e",
+                  "5894a81786f77427140b8347",
+                  "55d5f46a4bdc2d1b198b4567",
+                  "5ae30bad5acfc400185c2dc4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Rock River Arms A4 .458 SOCOM upper receiver",
+        "shortName": "RRA A4 .458",
+        "description": "The Rock River Arms A4 upper receiver for the .458 SOCOM: a forged flat-top with forward assist and dust cover, the ejection port enlarged for the .458 case and .458 SOCOM engraved on the right side. Takes only .458 SOCOM barrels; fitted with mounts for attaching additional equipment."
+      },
+      "po": {
+        "name": "Upper receiver Rock River Arms A4 .458 SOCOM para AR-15",
+        "shortName": "RRA A4 .458",
+        "description": "O upper receiver A4 da Rock River Arms para o .458 SOCOM: um flat-top forjado com forward assist e tampa da janela, a janela de ejeção ampliada para o estojo .458 e .458 SOCOM gravado do lado direito. Só aceita canos .458 SOCOM; tem trilhos para equipamento adicional."
+      },
+      "ru": {
+        "name": "Верхний ресивер Rock River Arms \"A4\" .458 SOCOM для AR-15",
+        "shortName": "RRA A4 .458",
+        "description": "Верхний ресивер Rock River Arms A4 под .458 SOCOM: кованый, с плоским верхом, форвард-ассистом и крышкой окна выброса, окно выброса расширено под гильзу .458, справа выгравировано .458 SOCOM. Подходит только к стволам .458 SOCOM; имеет направляющую для крепления дополнительного оборудования."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "7ace2c56bc2cbcc1736ce9a9": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 34900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "553cc5581b726b970be6ca40": {
+    "itemTplToClone": "5d4405aaa4b9361e6a4e6bd3",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "handbookPriceRoubles": 42000,
+    "fleaPriceRoubles": 54000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "reciever_ar15_wilson_billet_1163x40.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.42,
+      "Ergonomics": 7,
+      "Slots": [
+        {
+          "_id": "a443508f60197d3d76d0cc21",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "553cc5581b726b970be6ca40",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57ac965c24597706be5f975c",
+                  "57aca93d2459771f2c7e26db",
+                  "544a3f024bdc2d1d388b4568",
+                  "544a3a774bdc2d3a388b4567",
+                  "5d2dc3e548f035404a1a4798",
+                  "57adff4f24597737f373b6e6",
+                  "5c0517910db83400232ffee5",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5dfe6104585a0c3e995c7b82",
+                  "544a3d0a4bdc2d1b388b4567",
+                  "5d1b5e94d7ad1a2b865a96b0",
+                  "609bab8b455afd752b2e6138",
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "5b3b6dc75acfc47a8773fb1e",
+                  "615d8d878004cc50514c3233",
+                  "5b2389515acfc4771e1be0c0",
+                  "577d128124597739d65d0e56",
+                  "618b9643526131765025ab35",
+                  "618bab21526131765025ab3f",
+                  "5c86592b2e2216000e69e77c",
+                  "5a37ca54c4a282000d72296a",
+                  "5d0a29fed7ad1a002769ad08",
+                  "5c064c400db834001d23f468",
+                  "58d2664f86f7747fec5834f6",
+                  "57c69dd424597774c03b7bbc",
+                  "5b3b99265acfc4704b4a1afb",
+                  "5aa66a9be5b5b0214e506e89",
+                  "5aa66c72e5b5b00016327c93",
+                  "5c1cdd302e221602b3137250",
+                  "61714b2467085e45ef140b2c",
+                  "6171407e50224f204c1da3c5",
+                  "61713cc4d8e3106d9806c109",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "59db7eed86f77461f8380365",
+                  "5a1ead28fcdbcb001912fa9f",
+                  "5dff77c759400025ea5150cf",
+                  "626bb8532c923541184624b4",
+                  "62811f461d5df4475f46a332",
+                  "63fc449f5bd61c6cf3784a88",
+                  "6477772ea8a38bb2050ed4db",
+                  "6478641c19d732620e045e17",
+                  "64785e7c19d732620e045e15",
+                  "65392f611406374f82152ba5",
+                  "653931da5db71d30ab1d6296",
+                  "655f13e0a246670fb0373245",
+                  "6567e751a715f85433025998",
+                  "6761759e7ee06333f108bf86",
+                  "67641a851b2899700609901a",
+                  "68a5ab09c44fa287ba0a97b5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "9c924cb3faa594bc4235ba4e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "553cc5581b726b970be6ca40",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a05b383d8c695bea6fdbce05",
+                  "11ee614d06158570bc2064cd"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "3fc6e2012ac8d20759de140b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "553cc5581b726b970be6ca40",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c0e2f5cd174af02a012cfc9",
+                  "619b5db699fb192e7430664f",
+                  "5b2cfa535acfc432ff4db7a0",
+                  "5ae30db85acfc408fb139a05",
+                  "5c9a25172e2216000f20314e",
+                  "55f84c3c4bdc2d5f408b4576",
+                  "588b56d02459771481110ae2",
+                  "5c9a26332e2216001219ea70",
+                  "5ea16ada09aa976f2e7a51be",
+                  "5ea16acdfadf1d18c87b0784",
+                  "55d459824bdc2d892f8b4573",
+                  "5d122e7bd7ad1a07102d6d7f",
+                  "5d123102d7ad1a004e475fe5",
+                  "5d4405f0a4b9361e6a4e6bd9",
+                  "5c78f2792e221600106f4683",
+                  "5c78f26f2e221601da3581d1",
+                  "5c78f2492e221600114c9f04",
+                  "5c78f2612e221600114c9f0d",
+                  "6034e3e20ddce744014cb878",
+                  "6034e3d953a60014f970617b",
+                  "6034e3cb0ddce744014cb870",
+                  "5c6d5d8b2e221644fc630b39",
+                  "5d00e0cbd7ad1a6c6566a42d",
+                  "5d00f63bd7ad1a59283b1c1e",
+                  "6087e0336d0bd7580617bb7a",
+                  "595cfa8b86f77427437e845b",
+                  "595cf16b86f77427440c32e2",
+                  "63888bbd28e5cc32cc09d2b6",
+                  "63f4ba71f31d4a33b87bd046",
+                  "640b20359ab20e15ee445fa9",
+                  "647de824196bf69818044c93",
+                  "6895bd19d55f0ebf6a0c0306",
+                  "68a5dc0c2cd64a8b58023b87",
+                  "68a7000d7708ac5120060527",
+                  "68a6fff085a17dc1cb008066",
+                  "6643ed70bf869eb9f52881eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "0c829a98e33e9c31aea1c129",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "553cc5581b726b970be6ca40",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5bb20e49d4351e3bac1212de",
+                  "5ba26b17d4351e00367f9bdd",
+                  "5dfa3d7ac41b2312ea33362a",
+                  "5c1780312e221602b66cc189",
+                  "5fb6564947ce63734e3fa1da",
+                  "5bc09a18d4351e003562b68e",
+                  "5c18b9192e2216398b5a8104",
+                  "5fc0fa957283c4046c58147e",
+                  "5894a81786f77427140b8347",
+                  "55d5f46a4bdc2d1b198b4567",
+                  "5ae30bad5acfc400185c2dc4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Wilson Combat billet .458 SOCOM upper receiver",
+        "shortName": "WC billet",
+        "description": "The Wilson Combat billet upper receiver of the Recon Tactical in .458 SOCOM: machined from a solid block, without forward assist, with a dust cover marked RECON / TACTICAL and .458 SOCOM engraved on the left side. Takes only .458 SOCOM barrels; fitted with mounts for attaching additional equipment."
+      },
+      "po": {
+        "name": "Upper receiver billet Wilson Combat .458 SOCOM para AR-15",
+        "shortName": "WC billet",
+        "description": "O upper receiver billet da Wilson Combat do Recon Tactical em .458 SOCOM: usinado de um bloco maciço, sem forward assist, com tampa da janela gravada RECON / TACTICAL e .458 SOCOM gravado do lado esquerdo. Só aceita canos .458 SOCOM; tem trilhos para equipamento adicional."
+      },
+      "ru": {
+        "name": "Верхний ресивер Wilson Combat \"Billet\" .458 SOCOM для AR-15",
+        "shortName": "WC billet",
+        "description": "Фрезерованный верхний ресивер Wilson Combat от Recon Tactical под .458 SOCOM: выточен из цельного блока, без форвард-ассиста, с крышкой окна выброса с маркировкой RECON / TACTICAL и гравировкой .458 SOCOM на левой стороне. Подходит только к стволам .458 SOCOM; имеет направляющую для крепления дополнительного оборудования."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "3bfdf58646859678fa054b4f": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 51900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "a05b383d8c695bea6fdbce05": {
+    "itemTplToClone": "5c0e2f94d174af029f650d56",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 15500,
+    "fleaPriceRoubles": 22500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_ar15_rra_406mm_1163x40.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "f9473e3f8b0cc417b74c1235",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "a05b383d8c695bea6fdbce05",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "7db8d9c223b9d22d8e2ac3ce",
+                  "005d9c181c562974c744781b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "fba7b76f4d7f7765223d3817",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_gas_block",
+          "_parent": "a05b383d8c695bea6fdbce05",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643ed1864892fae7fa9df0b",
+                  "0de36cb02b6a125b7ce0f8f2",
+                  "855f86e50c772bfd57473075",
+                  "6139099e8d15fc98dd6da5b5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "Weight": 1.3,
+      "Ergonomics": -24,
+      "Recoil": -6,
+      "Velocity": 0,
+      "CenterOfImpact": 0.07,
+      "DurabilityBurnModificator": 0.85,
+      "HeatFactor": 0.92,
+      "CoolFactor": 0.96
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Rock River Arms .458 SOCOM 16 inch bull barrel",
+        "shortName": "16\" RRA .458",
+        "description": "A 16 inch (406mm) chrome-moly bull barrel for AR-15 based weapons chambered in .458 SOCOM, made by Rock River Arms, with a 1:14 twist and a carbine-length gas system. Heavy and slow to heat up. The muzzle is threaded 5/8\"-32, the most common thread for the .458 SOCOM, and it takes the low profile gas blocks made for big-bore heavy barrels."
+      },
+      "po": {
+        "name": "Cano bull de 16 polegadas .458 SOCOM Rock River Arms para AR-15",
+        "shortName": "16\" RRA .458",
+        "description": "Cano bull de 16 polegadas (406mm) em aço cromo-molibdênio, em .458 SOCOM, para armas da plataforma AR-15, feito pela Rock River Arms, com passo 1:14 e sistema de gás carbine. Pesado e lento para esquentar. A boca tem rosca 5/8\"-32, a mais comum no .458 SOCOM, e aceita os blocos de gás de perfil baixo feitos para canos pesados de grosso calibre."
+      },
+      "ru": {
+        "name": "Ствол 406мм тяжелый Rock River Arms .458 SOCOM для AR-15",
+        "shortName": "406мм RRA .458",
+        "description": "Тяжелый (bull) ствол длиной 16 дюймов (406мм) из хромомолибденовой стали для оружия на базе AR-15 под патрон .458 SOCOM, производство Rock River Arms, с шагом нарезов 1:14 и газовой системой карабинной длины. Тяжелый и медленно нагревается. Дульный срез имеет резьбу 5/8\"-32, самую распространенную для .458 SOCOM; подходят низкопрофильные газблоки, сделанные для тяжелых крупнокалиберных стволов."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "c0065c76ceeeaad87bab8bcf": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 19400,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "11ee614d06158570bc2064cd": {
+    "itemTplToClone": "5c0e2f94d174af029f650d56",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 22000,
+    "fleaPriceRoubles": 31000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_ar15_wilson_406mm_1163x40.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "f6e3f0f9be4649fe5d1d0530",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "11ee614d06158570bc2064cd",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a5c231ff3bc52c4fb04b3bda",
+                  "005d9c181c562974c744781b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6888a918fed8498dfffc86dc",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_gas_block",
+          "_parent": "11ee614d06158570bc2064cd",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6643ed1864892fae7fa9df0b",
+                  "0de36cb02b6a125b7ce0f8f2",
+                  "855f86e50c772bfd57473075",
+                  "6139099e8d15fc98dd6da5b5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        }
+      ],
+      "Weight": 0.87,
+      "Ergonomics": -16,
+      "Recoil": -4,
+      "Velocity": 0,
+      "CenterOfImpact": 0.05,
+      "DurabilityBurnModificator": 1.0,
+      "HeatFactor": 0.97,
+      "CoolFactor": 1.0
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Wilson Combat .458 SOCOM 16 inch match barrel",
+        "shortName": "16\" WC .458",
+        "description": "A 16 inch (406mm) match grade barrel in 416R stainless steel for AR-15 based weapons chambered in .458 SOCOM, made by Wilson Combat, with a 1:14 twist, a carbine-length gas system and a .875\" gas block journal. Lighter than a bull barrel and more accurate. The muzzle is threaded 11/16\"-24, the thread SilencerCo makes its .458 direct thread mount in."
+      },
+      "po": {
+        "name": "Cano match de 16 polegadas .458 SOCOM Wilson Combat para AR-15",
+        "shortName": "16\" WC .458",
+        "description": "Cano match de 16 polegadas (406mm) em inox 416R, em .458 SOCOM, para armas da plataforma AR-15, feito pela Wilson Combat, com passo 1:14, sistema de gás carbine e munhão do gás de .875\". Mais leve que um cano bull e mais preciso. A boca tem rosca 11/16\"-24, a rosca em que a SilencerCo faz a montagem direct thread para .458."
+      },
+      "ru": {
+        "name": "Ствол 406мм Wilson Combat \"Match\" .458 SOCOM для AR-15",
+        "shortName": "406мм WC .458",
+        "description": "Ствол match-класса длиной 16 дюймов (406мм) из нержавеющей стали 416R для оружия на базе AR-15 под патрон .458 SOCOM, производство Wilson Combat, с шагом нарезов 1:14, газовой системой карабинной длины и посадкой под газоблок .875\". Легче тяжелого ствола и точнее. Дульный срез имеет резьбу 11/16\"-24, в которой SilencerCo выпускает свой адаптер прямого монтажа для .458."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "30918a577c2ecec2c2cc11d6": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 27400,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "7db8d9c223b9d22d8e2ac3ce": {
+    "itemTplToClone": "5cf6937cd7f00c056c53fb39",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 11800,
+    "fleaPriceRoubles": 16500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "muzzle_ar15_rra_operator_1163x40.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.119,
+      "Recoil": -11,
+      "Ergonomics": -2
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Rock River Arms Operator .458 SOCOM muzzle brake",
+        "shortName": "Operator",
+        "description": "The Rock River Arms Operator muzzle brake for the .458 SOCOM, threaded 5/8\"-32: curved side ports, three vent holes on top and a toothed crown. At 4.2 oz it takes a big bite out of the recoil, at the cost of a lot of noise."
+      },
+      "po": {
+        "name": "Freio de boca Rock River Arms Operator .458 SOCOM para AR-15",
+        "shortName": "Operator",
+        "description": "O freio de boca Operator da Rock River Arms para o .458 SOCOM, com rosca 5/8\"-32: janelas laterais curvas, três furos de alívio em cima e coroa dentada. Com 4,2 oz, corta boa parte do recuo, ao custo de muito barulho."
+      },
+      "ru": {
+        "name": "Дульный тормоз Rock River Arms \"Operator\" .458 SOCOM для AR-15",
+        "shortName": "Operator",
+        "description": "Дульный тормоз Rock River Arms Operator для .458 SOCOM с резьбой 5/8\"-32: изогнутые боковые порты, три вентиляционных отверстия сверху и зубчатый венец. При массе 4.2 унции сильно снижает отдачу, но ценой сильного шума."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "609abc85c2fb6cb2c2379628": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 13500,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "a5c231ff3bc52c4fb04b3bda": {
+    "itemTplToClone": "5f6339d53ada5942720e2dc3",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 8600,
+    "fleaPriceRoubles": 12500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "muzzle_ar15_wilson_qcomp_1163x40.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.062,
+      "Recoil": -7,
+      "Ergonomics": -1,
+      "Loudness": 15
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Wilson Combat Q-Comp .458 SOCOM compensator",
+        "shortName": "Q-Comp",
+        "description": "The Wilson Combat Q-Comp for the .458 SOCOM, threaded 11/16\"-24: a 2.2 inch cylinder with long side slots that hold the muzzle down without the blast of a full brake. At 2.2 oz it is very light, but it cuts less recoil than a brake."
+      },
+      "po": {
+        "name": "Compensador Wilson Combat Q-Comp .458 SOCOM para AR-15",
+        "shortName": "Q-Comp",
+        "description": "O Q-Comp da Wilson Combat para o .458 SOCOM, com rosca 11/16\"-24: um cilindro de 2,2 polegadas com rasgos laterais longos que seguram a boca sem o estampido de um freio. Com 2,2 oz é muito leve, mas corta menos recuo que um freio."
+      },
+      "ru": {
+        "name": "Компенсатор Wilson Combat \"Q-Comp\" .458 SOCOM для AR-15",
+        "shortName": "Q-Comp",
+        "description": "Wilson Combat Q-Comp для .458 SOCOM с резьбой 11/16\"-24: цилиндр длиной 2.2 дюйма с длинными боковыми прорезями, который удерживает дульный срез внизу без резкого выхлопа полноценного тормоза. При массе 2.2 унции очень легкий, но снижает отдачу слабее, чем тормоз."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "1c39825baaf00154f155c15c": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 9900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "005d9c181c562974c744781b": {
+    "itemTplToClone": "59bffc1f86f77435b128b872",
+    "parentId": "550aa4dd4bdc2dc9348b4569",
+    "handbookParentId": "5b5f72f786f77447ec5d7702",
+    "handbookPriceRoubles": 4300,
+    "fleaPriceRoubles": 6500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "muzzle_ar15_silencerco_hybrid_46_dtm_1163x40.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.1,
+      "Slots": [
+        {
+          "_id": "59426b38e4a5c799b404762e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "005d9c181c562974c744781b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "59bffbb386f77435b379b9c2"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "SilencerCo Hybrid 46 .458 SOCOM Direct Thread Mount adapter",
+        "shortName": "DTM .458",
+        "description": "A SilencerCo direct thread mount for the Hybrid 46 suppressor with the bore opened for the 11.63mm bullet of the .458 SOCOM. SilencerCo rates the Hybrid 46 for the .458 SOCOM from a 16 inch barrel."
+      },
+      "po": {
+        "name": "Adaptador Direct Thread Mount SilencerCo Hybrid 46 .458 SOCOM",
+        "shortName": "DTM .458",
+        "description": "Uma montagem direct thread da SilencerCo para o supressor Hybrid 46 com o furo aberto para o projétil de 11,63mm do .458 SOCOM. A SilencerCo classifica o Hybrid 46 para o .458 SOCOM com cano de 16 polegadas."
+      },
+      "ru": {
+        "name": "Адаптер SilencerCo \"Direct Thread Mount\" .458 SOCOM для глушителей \"Hybrid 46\"",
+        "shortName": "DTM .458",
+        "description": "Адаптер прямого монтажа SilencerCo для глушителя Hybrid 46 с каналом, расточенным под пулю .458 SOCOM диаметром 11.63мм. SilencerCo допускает использование Hybrid 46 с .458 SOCOM на стволе длиной 16 дюймов."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "5b0ba7e6e63a3e044671ec60": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 4900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

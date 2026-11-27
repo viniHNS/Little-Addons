@@ -1,0 +1,75 @@
+{
+  "0a1b513a7c6b76e4479a7f55": {
+    "itemTplToClone": "5caf187cae92157c28402e43",
+    "parentId": "550aa4cd4bdc2dd8348b456c",
+    "handbookParentId": "5b5f731a86f774093e6cb4f9",
+    "handbookPriceRoubles": 49500,
+    "fleaPriceRoubles": 32000,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "silencer_ash12_oversized.bundle",
+        "rcid": ""
+      },
+      "Weight": 4.5,
+      "Width": 3,
+      "Height": 1,
+      "ExtraSizeLeft": 2,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": true,
+      "ExaminedByDefault": true,
+      "BackgroundColor": "blue",
+      "RarityPvE": "Rare",
+      "Ergonomics": -30,
+      "Recoil": -17,
+      "Loudness": -22,
+      "Velocity": 1.2,
+      "Accuracy": 0,
+      "HeatFactor": 1.2,
+      "CoolFactor": 1.1,
+      "DurabilityBurnModificator": 1.5,
+      "Durability": 100
+    },
+    "locales": {
+      "en": {
+        "name": "ASh-12 12.7x55 oversized sound suppressor",
+        "shortName": "ASh-12 XL",
+        "description": "An oversized sound suppressor for the ASh-12 12.7x55 assault rifle. Twice the volume of the standard unit: quieter and softer shooting, at the cost of weight, handling and a rifle that no longer fits where it used to."
+      },
+      "po": {
+        "name": "Supressor de som grande ASh-12 12.7x55",
+        "shortName": "ASh-12 XL",
+        "description": "Um supressor de som superdimensionado para o fuzil de assalto ASh-12 12.7x55. O dobro do volume da unidade padrão: mais silencioso e com menos recuo, ao custo de peso, manejo e um fuzil que não cabe mais onde cabia."
+      },
+      "ru": {
+        "name": "Глушитель увеличенного размера 12.7x55 для АШ-12",
+        "shortName": "АШ-12 XL",
+        "description": "Глушитель увеличенного размера для автомата АШ-12 12.7x55. Объем вдвое больше, чем у штатного: стрельба тише и мягче, но ценой веса, управляемости и того, что винтовка перестает помещаться там, где помещалась раньше."
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_muzzle"
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "54cb50c76803fa8b248b4571": {
+        "3ff5757c4d6bd7a45fc1eec1": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 2
+          },
+          "barters": [
+            {
+              "count": 54000,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "3be3bd563f7366f9e753d7ef": {
+    "itemTplToClone": "544a38634bdc2d58388b4568",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 1700,
+    "fleaPriceRoubles": 2600,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "muzzle_ar15_colt_usgi_a2_127x42.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.11
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Colt USGI A2 .50 Beowulf flash hider",
+        "shortName": "A2 .50",
+        "description": "The classic A2 \"birdcage\" flash hider, scaled up for the .50 Beowulf. Made for the 3/4\"-24 thread of .50 Beowulf barrels, with the bore opened for the 12.7 mm bullet."
+      },
+      "po": {
+        "name": "Quebra-chamas Colt USGI A2 .50 Beowulf para AR-15",
+        "shortName": "A2 .50",
+        "description": "O clássico quebra-chamas A2 \"gaiola\", em tamanho para o .50 Beowulf. Feito para a rosca 3/4\"-24 dos canos .50 Beowulf, com o furo aberto para o projétil de 12,7 mm."
+      },
+      "ru": {
+        "name": "Пламегаситель Colt \"USGI A2\" .50 Beowulf для AR-15",
+        "shortName": "A2 .50",
+        "description": "Классический пламегаситель A2 \"Птичья клетка\", увеличенный под .50 Beowulf. Рассчитан на резьбу 3/4\"-24 стволов .50 Beowulf, канал расточен под пулю 12.7 мм."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "6cb6385e38a1eb5564345e02": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "dde4e005e97bfb25792a9ffe": {
+    "itemTplToClone": "5cf6937cd7f00c056c53fb39",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 15500,
+    "fleaPriceRoubles": 21000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "muzzle_ar15_bulletec_st_6012_muzzle_brake_127x42.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.2
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Bulletec ST-6012 .50 Beowulf muzzle brake",
+        "shortName": "ST6012 .50",
+        "description": "The Bulletec ST-6012 muzzle brake in a .50 Beowulf version: large side ports that tame the recoil of the big-bore cartridge, at the cost of a lot of noise. Made for the 3/4\"-24 thread of .50 Beowulf barrels, with the bore opened for the 12.7 mm bullet."
+      },
+      "po": {
+        "name": "Freio de boca Bulletec ST-6012 .50 Beowulf para AR-15",
+        "shortName": "ST6012 .50",
+        "description": "O freio de boca Bulletec ST-6012 em versão .50 Beowulf: janelas laterais grandes que domam o recuo do cartucho de grosso calibre, ao custo de muito barulho. Feito para a rosca 3/4\"-24 dos canos .50 Beowulf, com o furo aberto para o projétil de 12,7 mm."
+      },
+      "ru": {
+        "name": "Дульный тормоз Bulletec \"ST-6012\" .50 Beowulf для AR-15",
+        "shortName": "ST6012 .50",
+        "description": "Дульный тормоз Bulletec ST-6012 в исполнении под .50 Beowulf: крупные боковые порты гасят отдачу мощного патрона, но сильно увеличивают шум. Рассчитан на резьбу 3/4\"-24 стволов .50 Beowulf, канал расточен под пулю 12.7 мм."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "6260bccc0280fab2d6c1a77e": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 16900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "95a5a0da7589fbb27f5109eb": {
+    "itemTplToClone": "664301213dd83ddae20dda18",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 10900,
+    "fleaPriceRoubles": 15500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "muzzle_ar15_deltatech_dtk_ar15_127x42.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.19
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 Delta-Tek DTK .50 Beowulf muzzle brake",
+        "shortName": "DTK .50",
+        "description": "The Delta-Tek DTK muzzle brake in a .50 Beowulf version, with angled baffles that push the gas up and to the sides. Made for the 3/4\"-24 thread of .50 Beowulf barrels, with the bore opened for the 12.7 mm bullet."
+      },
+      "po": {
+        "name": "Freio de boca Delta-Tek DTK .50 Beowulf para AR-15",
+        "shortName": "DTK .50",
+        "description": "O freio de boca Delta-Tek DTK em versão .50 Beowulf, com defletores inclinados que jogam o gás para cima e para os lados. Feito para a rosca 3/4\"-24 dos canos .50 Beowulf, com o furo aberto para o projétil de 12,7 mm."
+      },
+      "ru": {
+        "name": "Дульный тормоз Дельта-Тек \"ДТК\" .50 Beowulf для AR-15",
+        "shortName": "ДТК .50",
+        "description": "Дульный тормоз Дельта-Тек ДТК в исполнении под .50 Beowulf, с наклонными перегородками, которые отводят газы вверх и в стороны. Рассчитан на резьбу 3/4\"-24 стволов .50 Beowulf, канал расточен под пулю 12.7 мм."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "a3709a2c787d5bf0a095e320": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 11900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "284c876817e22579978a2fce": {
+    "itemTplToClone": "5cc9b815d7f00c000e2579d6",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "handbookPriceRoubles": 9000,
+    "fleaPriceRoubles": 13500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "muzzle_ar15_troy_claymore_muzzle_brake_127x42.bundle",
+        "rcid": ""
+      },
+      "Slots": [],
+      "Weight": 0.12
+    },
+    "locales": {
+      "en": {
+        "name": "AR-15 TROY Claymore .50 Beowulf muzzle brake",
+        "shortName": "Claymore .50",
+        "description": "The TROY Claymore muzzle brake with its toothed crown, in a .50 Beowulf version. Made for the 3/4\"-24 thread of .50 Beowulf barrels, with the bore opened for the 12.7 mm bullet."
+      },
+      "po": {
+        "name": "Freio de boca TROY Claymore .50 Beowulf para AR-15",
+        "shortName": "Claymore .50",
+        "description": "O freio de boca TROY Claymore com a coroa dentada, em versão .50 Beowulf. Feito para a rosca 3/4\"-24 dos canos .50 Beowulf, com o furo aberto para o projétil de 12,7 mm."
+      },
+      "ru": {
+        "name": "Дульный тормоз TROY \"Claymore\" .50 Beowulf для AR-15",
+        "shortName": "Claymore .50",
+        "description": "Дульный тормоз TROY Claymore с зубчатым венцом в исполнении под .50 Beowulf. Рассчитан на резьбу 3/4\"-24 стволов .50 Beowulf, канал расточен под пулю 12.7 мм."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "08927cd36be3e9d07443499f": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 9800,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

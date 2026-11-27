@@ -1,0 +1,192 @@
+{
+  "e17d2dde5623f5a501ddf8a2": {
+    "_id": "e17d2dde5623f5a501ddf8a2",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "LAR-458 Tactical Carbine",
+    "_encyclopedia": "15077765fd2d6580f885c6c0",
+    "_parent": "ce62245d20437ab93714bc45",
+    "_items": [
+      {
+        "_id": "ce62245d20437ab93714bc45",
+        "_tpl": "15077765fd2d6580f885c6c0",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "6f76bac09b8865d43bd74e7c",
+        "_tpl": "57c55efc2459772d2c6271e7",
+        "parentId": "ce62245d20437ab93714bc45",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "7ecaecfaad96fc2be57c95de",
+        "_tpl": "6643ed867ca1c85e01d78c4a",
+        "parentId": "ce62245d20437ab93714bc45",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "e1c9bd7fc54e05695aa02e61",
+        "_tpl": "56bb41c8c480dbf6f8daf916",
+        "parentId": "ce62245d20437ab93714bc45",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "0aeb765a4854b5e6c9d82fe6",
+        "_tpl": "a05b383d8c695bea6fdbce05",
+        "parentId": "e1c9bd7fc54e05695aa02e61",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "2abd5f3c703e0e4f0e865c3c",
+        "_tpl": "7db8d9c223b9d22d8e2ac3ce",
+        "parentId": "0aeb765a4854b5e6c9d82fe6",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "0d4b604fc994906572c6f285",
+        "_tpl": "0de36cb02b6a125b7ce0f8f2",
+        "parentId": "0aeb765a4854b5e6c9d82fe6",
+        "slotId": "mod_gas_block"
+      },
+      {
+        "_id": "92714e0000d0db66771e2540",
+        "_tpl": "640b20359ab20e15ee445fa9",
+        "parentId": "e1c9bd7fc54e05695aa02e61",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "fd99eb1bffdd7c5f815e174d",
+        "_tpl": "5bc09a18d4351e003562b68e",
+        "parentId": "e1c9bd7fc54e05695aa02e61",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "94bfee22b0b26c7eac4ac26d",
+        "_tpl": "5bc09a30d4351e00367fb7c8",
+        "parentId": "92714e0000d0db66771e2540",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "24d47aedb40247229af8dca4",
+        "_tpl": "5649be884bdc2d79388b4577",
+        "parentId": "ce62245d20437ab93714bc45",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "3816b64582e7767744e06015",
+        "_tpl": "5c793fde2e221601da358614",
+        "parentId": "24d47aedb40247229af8dca4",
+        "slotId": "mod_stock_000"
+      },
+      {
+        "_id": "7032371c02f6a95295ec5000",
+        "_tpl": "55d44fd14bdc2d962f8b456e",
+        "parentId": "ce62245d20437ab93714bc45",
+        "slotId": "mod_charge"
+      }
+    ]
+  },
+  "3995342da4d2f1c5d2236f9a": {
+    "_id": "3995342da4d2f1c5d2236f9a",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Recon Tactical .458",
+    "_encyclopedia": "a781a537d0012607adc4858b",
+    "_parent": "0b7457e553ca2e595b41dcb3",
+    "_items": [
+      {
+        "_id": "0b7457e553ca2e595b41dcb3",
+        "_tpl": "a781a537d0012607adc4858b",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "3b7060e68ff22942c99851e9",
+        "_tpl": "55802f5d4bdc2dac148b458f",
+        "parentId": "0b7457e553ca2e595b41dcb3",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "b72dc49f7f28393eb5a6bbf5",
+        "_tpl": "6643ed867ca1c85e01d78c4a",
+        "parentId": "0b7457e553ca2e595b41dcb3",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "56f520461faa1971c974e0dd",
+        "_tpl": "553cc5581b726b970be6ca40",
+        "parentId": "0b7457e553ca2e595b41dcb3",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "2f9ac0ddc0eb47253f7c6621",
+        "_tpl": "11ee614d06158570bc2064cd",
+        "parentId": "56f520461faa1971c974e0dd",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "4ed4996537cd095e60ec885f",
+        "_tpl": "a5c231ff3bc52c4fb04b3bda",
+        "parentId": "2f9ac0ddc0eb47253f7c6621",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "75c9ee772486ea10746c3d9b",
+        "_tpl": "0de36cb02b6a125b7ce0f8f2",
+        "parentId": "2f9ac0ddc0eb47253f7c6621",
+        "slotId": "mod_gas_block"
+      },
+      {
+        "_id": "28e14de3605f0e9727a2705c",
+        "_tpl": "6034e3d953a60014f970617b",
+        "parentId": "56f520461faa1971c974e0dd",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "d00638bd4b15b3a3f5f0bf4b",
+        "_tpl": "5bc09a18d4351e003562b68e",
+        "parentId": "56f520461faa1971c974e0dd",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "75f37232d5df013b916df3d7",
+        "_tpl": "5bc09a30d4351e00367fb7c8",
+        "parentId": "28e14de3605f0e9727a2705c",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "b58a3275d095f1e6bfad4e94",
+        "_tpl": "5649be884bdc2d79388b4577",
+        "parentId": "0b7457e553ca2e595b41dcb3",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "46964d7c7ebb0ea2f7251eef",
+        "_tpl": "5fbbaa86f9986c4cff3fe5f6",
+        "parentId": "b58a3275d095f1e6bfad4e94",
+        "slotId": "mod_stock_000"
+      },
+      {
+        "_id": "0b5365e76ccdae36eec1c9cd",
+        "_tpl": "55d44fd14bdc2d962f8b456e",
+        "parentId": "0b7457e553ca2e595b41dcb3",
+        "slotId": "mod_charge"
+      }
+    ]
+  }
+}

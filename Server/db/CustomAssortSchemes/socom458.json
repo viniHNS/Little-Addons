@@ -1,0 +1,208 @@
+{
+  "5a7c2eca46aef81a7ca2145d": {
+    "items": [
+      {
+        "_id": "d1210bc95f78889b68cec21f",
+        "_tpl": "15077765fd2d6580f885c6c0",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true,
+          "BuyRestrictionMax": 2,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "b8b549b7dae4a136bf870c0d",
+        "_tpl": "57c55efc2459772d2c6271e7",
+        "parentId": "d1210bc95f78889b68cec21f",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "14175a2dd9390c6770701aa3",
+        "_tpl": "6643ed867ca1c85e01d78c4a",
+        "parentId": "d1210bc95f78889b68cec21f",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "e92c782bd4f6c7b65cc1c64c",
+        "_tpl": "56bb41c8c480dbf6f8daf916",
+        "parentId": "d1210bc95f78889b68cec21f",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "dfab2935c11f7a5ab6838ad7",
+        "_tpl": "a05b383d8c695bea6fdbce05",
+        "parentId": "e92c782bd4f6c7b65cc1c64c",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "e5f1d6c9104892befa1d5384",
+        "_tpl": "7db8d9c223b9d22d8e2ac3ce",
+        "parentId": "dfab2935c11f7a5ab6838ad7",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "ab97d27309cb7d515e89f635",
+        "_tpl": "0de36cb02b6a125b7ce0f8f2",
+        "parentId": "dfab2935c11f7a5ab6838ad7",
+        "slotId": "mod_gas_block"
+      },
+      {
+        "_id": "964fa0598fbb0885bb0d5bfd",
+        "_tpl": "640b20359ab20e15ee445fa9",
+        "parentId": "e92c782bd4f6c7b65cc1c64c",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "cc3b4dc78f3448b573f0480e",
+        "_tpl": "5bc09a18d4351e003562b68e",
+        "parentId": "e92c782bd4f6c7b65cc1c64c",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "e785f6eb11de84e3facbb27c",
+        "_tpl": "5bc09a30d4351e00367fb7c8",
+        "parentId": "964fa0598fbb0885bb0d5bfd",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "2e8870efae6247c49bbf972b",
+        "_tpl": "5649be884bdc2d79388b4577",
+        "parentId": "d1210bc95f78889b68cec21f",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "dba1371a07a76c70b1bae423",
+        "_tpl": "5c793fde2e221601da358614",
+        "parentId": "2e8870efae6247c49bbf972b",
+        "slotId": "mod_stock_000"
+      },
+      {
+        "_id": "bbe98cf8394eccfbc07c1a25",
+        "_tpl": "55d44fd14bdc2d962f8b456e",
+        "parentId": "d1210bc95f78889b68cec21f",
+        "slotId": "mod_charge"
+      },
+      {
+        "_id": "8d161fbc75f53b3114ff3a89",
+        "_tpl": "a781a537d0012607adc4858b",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true,
+          "BuyRestrictionMax": 1,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "714455f35a2c0d8fdecb0048",
+        "_tpl": "55802f5d4bdc2dac148b458f",
+        "parentId": "8d161fbc75f53b3114ff3a89",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "b7a5b466e179adf76b03f981",
+        "_tpl": "6643ed867ca1c85e01d78c4a",
+        "parentId": "8d161fbc75f53b3114ff3a89",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "82e205ad733646e256325095",
+        "_tpl": "553cc5581b726b970be6ca40",
+        "parentId": "8d161fbc75f53b3114ff3a89",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "817ff65d5eda67d50e12913a",
+        "_tpl": "11ee614d06158570bc2064cd",
+        "parentId": "82e205ad733646e256325095",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "5ad355e05cf3748aa7ef7606",
+        "_tpl": "a5c231ff3bc52c4fb04b3bda",
+        "parentId": "817ff65d5eda67d50e12913a",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "ff678541653af782b7015c04",
+        "_tpl": "0de36cb02b6a125b7ce0f8f2",
+        "parentId": "817ff65d5eda67d50e12913a",
+        "slotId": "mod_gas_block"
+      },
+      {
+        "_id": "baee61b9ad70c08c9dbb9d84",
+        "_tpl": "6034e3d953a60014f970617b",
+        "parentId": "82e205ad733646e256325095",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "4e36f352dad516ef5ec8eefb",
+        "_tpl": "5bc09a18d4351e003562b68e",
+        "parentId": "82e205ad733646e256325095",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "fb2e5fd304f498f5c3130946",
+        "_tpl": "5bc09a30d4351e00367fb7c8",
+        "parentId": "baee61b9ad70c08c9dbb9d84",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "dc4ac70d6b3f6a41e55e1e52",
+        "_tpl": "5649be884bdc2d79388b4577",
+        "parentId": "8d161fbc75f53b3114ff3a89",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "f579b08b6c7ec10bc6e46108",
+        "_tpl": "5fbbaa86f9986c4cff3fe5f6",
+        "parentId": "dc4ac70d6b3f6a41e55e1e52",
+        "slotId": "mod_stock_000"
+      },
+      {
+        "_id": "11f0244827839456b1a74e5b",
+        "_tpl": "55d44fd14bdc2d962f8b456e",
+        "parentId": "8d161fbc75f53b3114ff3a89",
+        "slotId": "mod_charge"
+      }
+    ],
+    "barter_scheme": {
+      "d1210bc95f78889b68cec21f": [
+        [
+          {
+            "count": 172000,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ],
+      "8d161fbc75f53b3114ff3a89": [
+        [
+          {
+            "count": 245000,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "d1210bc95f78889b68cec21f": 3,
+      "8d161fbc75f53b3114ff3a89": 4
+    }
+  }
+}

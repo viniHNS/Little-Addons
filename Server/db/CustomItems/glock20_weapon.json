@@ -1,0 +1,829 @@
+{
+  "ad9abb69f303902dc7695c5d": {
+    "itemTplToClone": "5a7ae0c351dfba0017554310",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "handbookPriceRoubles": 21000,
+    "fleaPriceRoubles": 34000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "weapon_glock_glock_20_10x25_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber10x25",
+      "defAmmo": "e8f5463abdd2b4543ad8d06b",
+      "defMagType": "d47525fc1329fbc891449f6d",
+      "Chambers": [
+        {
+          "_id": "f5513b93bf0b36bf31701162",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "e8f5463abdd2b4543ad8d06b",
+                  "56379d5cf94c8205b6310193",
+                  "2cd7fe765b5c4c3d0c658dc0",
+                  "e3f78a76321aaa8a7523cd92"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "613fa0e0b04d65a59e8563b6",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "568f25afd738ff15ee7568ba",
+                  "046f1d8ac8d58158db355513",
+                  "2d55786a23a66ce846de871f"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "e9ffebdf29f84601fe81f92f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a7b4960e899ef197b331a2d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "6a2ef04669b91ba5cfa9c117",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_reciever",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "f47a0076ee215e081179cab8",
+                  "34a3de88b769eb8ef2364590"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "e68025ca216088137b0fe4b1",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": 0,
+                "Filter": [
+                  "2ab0cb21545d68b56a072ff6",
+                  "d47525fc1329fbc891449f6d",
+                  "4d91257119640f8807da3e59"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "ee62bd6435b8d9473827717f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_tactical",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a800961159bd4315e3a1657",
+                  "5cc9c20cd7f00c001336c65d",
+                  "5d2369418abbc306c62e0c80",
+                  "5b07dd285acfc4001754240d",
+                  "56def37dd2720bec348b456a",
+                  "5a7b483fe899ef0016170d15",
+                  "5a5f1ce64f39f90b401987bc",
+                  "560d657b4bdc2da74d8b4572",
+                  "5a7ad4af51dfba0013379717",
+                  "5a7b4900e899ef197b331a2a",
+                  "6272370ee4013c5d7e31f418",
+                  "6272379924e29f06af4d5ecb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "9808198f444215a0b9635068",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a7ad55551dfba0015068f42"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "d69ca9e087348529e4b29446",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "ad9abb69f303902dc7695c5d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5d1c702ad7ad1a632267f429"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "RecoilForceUp": 476,
+      "RecoilForceBack": 372,
+      "RecolDispersion": 10,
+      "RecoilCamera": 0.012,
+      "Ergonomics": 86,
+      "Weight": 0.25,
+      "RarityPvE": "Rare"
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 20 10mm pistol",
+        "shortName": "Glock 20",
+        "description": "The Glock 20 is the 10mm Auto member of the Glock family: the same safe-action, polymer-frame, built stronger around the full-power 10x25mm cartridge. Popular with hunters and outdoorsmen as a sidearm that hits far above its size."
+      },
+      "po": {
+        "name": "Pistola Glock 20 10mm",
+        "shortName": "Glock 20",
+        "description": "A Glock 20 é a integrante em 10mm Auto da família Glock: o mesmo projeto de armação de polímero, reforçado para o cartucho 10x25mm de carga plena. Querida por caçadores e gente do mato como arma de porte que bate muito acima do tamanho."
+      },
+      "ru": {
+        "name": "Пистолет Glock 20 10mm",
+        "shortName": "Glock 20",
+        "description": "Glock 20 является моделью семейства Glock под патрон 10mm Auto: тот же Safe Action и полимерная рамка, но усиленная под мощный патрон 10x25мм. Популярен у охотников и любителей активного отдыха как оружие самообороны, бьющее намного выше своего размера."
+      }
+    },
+    "addtoInventorySlots": [
+      "Holster",
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoTraders": false
+  },
+  "f47a0076ee215e081179cab8": {
+    "itemTplToClone": "5a6f5e048dc32e00094b97da",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "handbookPriceRoubles": 6200,
+    "fleaPriceRoubles": 9800,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "reciever_glock_glock_20_std.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "ad782b4db3aca97f12514f08",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "f47a0076ee215e081179cab8",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a7d9122159bd4001438dbf4",
+                  "5a6f5d528dc32e00094b97d9",
+                  "5a7d912f159bd400165484f3",
+                  "5a71e0fb8dc32e00094b97f2",
+                  "630765cb962d0247b029dc45"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "7fa5051538c86c20bd6dd6fa",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "f47a0076ee215e081179cab8",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a7d90eb159bd400165484f1",
+                  "5a6f58f68dc32e000a311390",
+                  "5a7d9104159bd400134c8c21",
+                  "5a71e0048dc32e000c52ecc8",
+                  "630765777d50ff5e8a1ea718"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Weight": 0.39
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 20 pistol slide",
+        "shortName": "G20 slide",
+        "description": "The standard factory slide of the Glock 20, roll-marked 10mm Auto."
+      },
+      "po": {
+        "name": "Ferrolho da pistola Glock 20",
+        "shortName": "Ferr. G20",
+        "description": "O ferrolho de fábrica da Glock 20, com a gravação 10mm Auto."
+      },
+      "ru": {
+        "name": "Затвор для Glock 20",
+        "shortName": "G20",
+        "description": "Штатный заводской затвор Glock 20 с маркировкой 10mm Auto."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "0e93cdf9480d7d3dee62036e": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 7400,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "34a3de88b769eb8ef2364590": {
+    "itemTplToClone": "5a6f5e048dc32e00094b97da",
+    "parentId": "55818a304bdc2db5418b457d",
+    "handbookParentId": "5b5f764186f77447ec5d7714",
+    "handbookPriceRoubles": 38000,
+    "fleaPriceRoubles": 52000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "reciever_glock_glock_20_long.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "9335c02e63f29274ea29b52a",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "34a3de88b769eb8ef2364590",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a7d9122159bd4001438dbf4",
+                  "5a6f5d528dc32e00094b97d9",
+                  "5a7d912f159bd400165484f3",
+                  "5a71e0fb8dc32e00094b97f2",
+                  "630765cb962d0247b029dc45"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "f9239c1e618d9498b8f12b05",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "34a3de88b769eb8ef2364590",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a7d90eb159bd400165484f1",
+                  "5a6f58f68dc32e000a311390",
+                  "5a7d9104159bd400134c8c21",
+                  "5a71e0048dc32e000c52ecc8",
+                  "630765777d50ff5e8a1ea718"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Weight": 1.05,
+      "Ergonomics": -14,
+      "Recoil": -9,
+      "Width": 5,
+      "ExtraSizeLeft": 3,
+      "ConflictingItems": [
+        "568f25afd738ff15ee7568ba",
+        "046f1d8ac8d58158db355513"
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 20 16 inch long slide",
+        "shortName": "G20 long",
+        "description": "A custom one-piece slide for the Glock 20 that covers a 16 inch barrel from the breech to the muzzle, with the front sight moved all the way forward for a very long sight radius. Heavy: the extra steel soaks up recoil and slows the handling. It only works with the 16 inch barrel."
+      },
+      "po": {
+        "name": "Ferrolho longo de 16 polegadas da Glock 20",
+        "shortName": "G20 longo",
+        "description": "Um ferrolho inteiriço sob medida para a Glock 20 que cobre um cano de 16 polegadas da culatra à boca, com a massa de mira levada até a ponta para uma linha de mira bem longa. Pesado: o aço a mais absorve o recuo e deixa o manejo lento. Só funciona com o cano de 16 polegadas."
+      },
+      "ru": {
+        "name": "Удлиненный затвор 16 дюймов для Glock 20",
+        "shortName": "G20 длин.",
+        "description": "Кастомный цельный затвор для Glock 20, который закрывает ствол длиной 16 дюймов от патронника до дульного среза; мушка вынесена максимально вперед, что дает очень длинную прицельную линию. Тяжелый: лишняя сталь гасит отдачу, но замедляет обращение с оружием. Работает только со стволом 16 дюймов."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "483786c9abc4859c0b441b1d": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 2
+          },
+          "barters": [
+            {
+              "count": 46000,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "568f25afd738ff15ee7568ba": {
+    "itemTplToClone": "5a6b5f868dc32e000a311389",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 4300,
+    "fleaPriceRoubles": 7200,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_glock_glock_117mm_10x25.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.2
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 20 10mm 117mm barrel",
+        "shortName": "G20 117mm",
+        "description": "The standard 117mm factory barrel of the Glock 20, in 10mm Auto."
+      },
+      "po": {
+        "name": "Cano de 117mm 10mm da Glock 20",
+        "shortName": "G20 117mm",
+        "description": "O cano de fábrica de 117mm da Glock 20, em 10mm Auto."
+      },
+      "ru": {
+        "name": "Ствол 117мм для Glock 20 10mm",
+        "shortName": "G20 117мм",
+        "description": "Штатный заводской ствол Glock 20 длиной 117мм, под 10mm Auto."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "3730e445b3a8ce856936b27d": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 5200,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "046f1d8ac8d58158db355513": {
+    "itemTplToClone": "5a6b5b8a8dc32e001207faf3",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 9800,
+    "fleaPriceRoubles": 14500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_glock_lwd_threaded_10x25.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "9695bd611c570e9c4e88e665",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "046f1d8ac8d58158db355513",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5fc4b97bab884124df0cd5e3"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Weight": 0.21
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 20 10mm Lone Wolf AlphaWolf threaded barrel",
+        "shortName": "AW G20 thr",
+        "description": "The Lone Wolf AlphaWolf barrel for the Glock 20 in 10mm Auto, slightly longer than the factory one and threaded at the muzzle."
+      },
+      "po": {
+        "name": "Cano com rosca Lone Wolf AlphaWolf 10mm para Glock 20",
+        "shortName": "AW G20 rosca",
+        "description": "O cano Lone Wolf AlphaWolf para a Glock 20 em 10mm Auto, um pouco mais longo que o de fábrica e com rosca na boca."
+      },
+      "ru": {
+        "name": "Ствол с резьбой Lone Wolf \"AlphaWolf\" для Glock 20 10mm",
+        "shortName": "G20 AW рез.",
+        "description": "Ствол Lone Wolf AlphaWolf для Glock 20 под 10mm Auto, немного длиннее заводского, с резьбой на дульном срезе."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "78eaf24b5aaa576fefb52496": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 11800,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "2d55786a23a66ce846de871f": {
+    "itemTplToClone": "5a6b5b8a8dc32e001207faf3",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 26000,
+    "fleaPriceRoubles": 39000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "barrel_glock_406mm_10x25.bundle",
+        "rcid": ""
+      },
+      "Slots": [
+        {
+          "_id": "e121340d18ea03467266e9fe",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "2d55786a23a66ce846de871f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5fc4b97bab884124df0cd5e3"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Weight": 0.62,
+      "Ergonomics": -16,
+      "Recoil": -7,
+      "Velocity": 14.0,
+      "CenterOfImpact": 0.16,
+      "Width": 4,
+      "ExtraSizeLeft": 3,
+      "HeatFactor": 0.94,
+      "CoolFactor": 0.97
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 20 10mm 406mm threaded barrel",
+        "shortName": "G20 16\"",
+        "description": "A 16 inch carbine-length barrel for the Glock 20 in 10mm Auto, threaded at the muzzle. It is 16 inches (406mm) long: the pistol ends up as long as a carbine, with the velocity to match. It sticks far out of the standard slide, or sits inside the 16 inch long slide."
+      },
+      "po": {
+        "name": "Cano com rosca de 406mm 10mm para Glock 20",
+        "shortName": "G20 16\"",
+        "description": "Cano de 16 polegadas, comprimento de carabina, para a Glock 20 em 10mm Auto, com rosca na boca. Tem 16 polegadas (406mm): a pistola fica do comprimento de uma carabina, com a velocidade correspondente. Fica bem para fora do ferrolho padrão, ou dentro do ferrolho longo de 16 polegadas."
+      },
+      "ru": {
+        "name": "Ствол 406мм с резьбой для Glock 20 10mm",
+        "shortName": "G20 16\"",
+        "description": "Ствол карабинной длины 16 дюймов для Glock 20 под 10mm Auto, с резьбой на дульном срезе. Его длина 16 дюймов (406мм): пистолет становится таким же длинным, как карабин, и получает соответствующую начальную скорость пули. Сильно выступает из штатного затвора или помещается внутри затвора 16 дюймов."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "d1640dca5af76b903e73d25e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 2
+          },
+          "barters": [
+            {
+              "count": 31500,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "d47525fc1329fbc891449f6d": {
+    "itemTplToClone": "5fb651b52b1b027b1f50bcff",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 2100,
+    "fleaPriceRoubles": 3900,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mag_glock_glock_20_10x25_15.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "398ce08281ba441691800412",
+          "_max_count": 15,
+          "_name": "cartridges",
+          "_parent": "d47525fc1329fbc891449f6d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "e8f5463abdd2b4543ad8d06b",
+                  "56379d5cf94c8205b6310193",
+                  "2cd7fe765b5c4c3d0c658dc0",
+                  "e3f78a76321aaa8a7523cd92"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.09
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 10mm 15-round magazine",
+        "shortName": "G20 15",
+        "description": "The standard 15-round magazine of the Glock 20 in 10mm Auto: polymer body over a steel insert."
+      },
+      "po": {
+        "name": "Carregador de 15 munições 10mm para Glock",
+        "shortName": "G20 15",
+        "description": "O carregador padrão de 15 munições da Glock 20 em 10mm Auto: corpo de polímero sobre alma de aço."
+      },
+      "ru": {
+        "name": "Магазин на 15 патронов 10mm для Glock",
+        "shortName": "G20 15",
+        "description": "Штатный 15-зарядный магазин Glock 20 под 10mm Auto: полимерный корпус со стальной вставкой."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "397c8a658f8a96732079a34c": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 2600,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "2ab0cb21545d68b56a072ff6": {
+    "itemTplToClone": "5fb651b52b1b027b1f50bcff",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 1500,
+    "fleaPriceRoubles": 2600,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mag_glock_glock_20_10x25_10.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "b52e515e702e57c36aa845b6",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "2ab0cb21545d68b56a072ff6",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "e8f5463abdd2b4543ad8d06b",
+                  "56379d5cf94c8205b6310193",
+                  "2cd7fe765b5c4c3d0c658dc0",
+                  "e3f78a76321aaa8a7523cd92"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.085
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 10mm 10-round magazine",
+        "shortName": "G20 10",
+        "description": "The 10-round restricted-capacity magazine Glock makes for the Glock 20 in 10mm Auto: the same body as the standard one, blocked at ten rounds for places where magazines are limited."
+      },
+      "po": {
+        "name": "Carregador de 10 munições 10mm para Glock",
+        "shortName": "G20 10",
+        "description": "O carregador de capacidade restrita de 10 munições que a Glock faz para a Glock 20 em 10mm Auto: o mesmo corpo do padrão, travado em dez tiros para lugares que limitam os carregadores."
+      },
+      "ru": {
+        "name": "Магазин на 10 патронов 10mm для Glock",
+        "shortName": "G20 10",
+        "description": "10-зарядный магазин ограниченной емкости, который Glock выпускает для Glock 20 под 10mm Auto: тот же корпус, что и у штатного, но с ограничителем на десять патронов, для мест, где емкость магазинов ограничена."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "ac63d3f89e7c2d82908a5181": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999
+          },
+          "barters": [
+            {
+              "count": 1800,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "4d91257119640f8807da3e59": {
+    "itemTplToClone": "5fb651dc85f90547f674b6f4",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 7800,
+    "fleaPriceRoubles": 13500,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mag_glock_kriss_magex2_g20_10x25_33.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "649f0214003db133015c505e",
+          "_max_count": 33,
+          "_name": "cartridges",
+          "_parent": "4d91257119640f8807da3e59",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "e8f5463abdd2b4543ad8d06b",
+                  "56379d5cf94c8205b6310193",
+                  "2cd7fe765b5c4c3d0c658dc0",
+                  "e3f78a76321aaa8a7523cd92"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.2
+    },
+    "locales": {
+      "en": {
+        "name": "Glock 10mm KRISS MagEx2 G20 33-round magazine",
+        "shortName": "MagEx2 33",
+        "description": "A factory 15-round Glock 20 magazine with the KRISS MagEx2 G20 extension kit. Long and heavy under the grip."
+      },
+      "po": {
+        "name": "Carregador KRISS MagEx2 G20 de 33 munições 10mm para Glock",
+        "shortName": "MagEx2 33",
+        "description": "Um carregador de fábrica de 15 da Glock 20 com o kit de extensão KRISS MagEx2 G20. Comprido e pesado embaixo do punho."
+      },
+      "ru": {
+        "name": "Магазин KRISS \"MagEx2 G20\" на 33 патрона 10mm для Glock",
+        "shortName": "MagEx2 33",
+        "description": "Заводской 15-зарядный магазин Glock 20 с комплектом расширения KRISS MagEx2 G20. Длинный и тяжелый под рукояткой."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5a7c2eca46aef81a7ca2145d": {
+        "0e6571d6afccb005ab8d281e": {
+          "barterSettings": {
+            "loyalLevel": 3,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 4
+          },
+          "barters": [
+            {
+              "count": 9800,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

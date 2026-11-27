@@ -1,0 +1,94 @@
+{
+  "07c128931001a6826970d825": {
+    "itemTplToClone": "668fe5c5f35310705d02b696",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "handbookPriceRoubles": 6900,
+    "fleaPriceRoubles": 21000,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_deagle_127x33_15.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "54fe8de8d2b5e23734d54950",
+          "_max_count": 15,
+          "_name": "cartridges",
+          "_parent": "07c128931001a6826970d825",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "668fe62ac62660a5d8071446",
+                  "66a0d1e0ed648d72fe064d06",
+                  "66a0d1c87d0d369e270bb9de",
+                  "66a0d1f88486c69fce00fdf6",
+                  "fc4a9f63b7be246fa0669c46"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.33,
+      "Width": 1,
+      "Height": 2,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 1,
+      "ExtraSizeForceAdd": false,
+      "ExaminedByDefault": true,
+      "BackgroundColor": "yellow",
+      "RarityPvE": "Rare",
+      "Ergonomics": -5,
+      "LoadUnloadModifier": -25,
+      "CheckTimeModifier": -20,
+      "MalfunctionChance": 0.09,
+      "VisibleAmmoRangesString": "1-3",
+      "magAnimationIndex": 1
+    },
+    "locales": {
+      "en": {
+        "name": "Desert Eagle .50 AE 15-round magazine",
+        "shortName": "DE 15",
+        "description": "An extended 15-round .50 AE magazine for the Desert Eagle pistol. It sticks well out of the grip, with a higher chance of a malfunction."
+      },
+      "po": {
+        "name": "Carregador de 15 munições .50 AE para Desert Eagle",
+        "shortName": "DE 15",
+        "description": "Um carregador estendido de 15 munições .50 AE para a pistola Desert Eagle. Sai bem para fora do punho, com chance maior de falha."
+      },
+      "ru": {
+        "name": "Магазин на 15 патронов .50 AE для Desert Eagle",
+        "shortName": "DE 15",
+        "description": "Увеличенный 15-зарядный магазин .50 AE для пистолета Desert Eagle. Сильно выступает из рукоятки, с повышенным риском задержки."
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_magazine"
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "5a11ff5a0a9abf3b33d51959": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 5
+          },
+          "barters": [
+            {
+              "count": 14900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

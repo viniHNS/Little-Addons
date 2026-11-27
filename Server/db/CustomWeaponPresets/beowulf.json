@@ -1,0 +1,97 @@
+{
+  "6108eb3c744be84c763f5d8b": {
+    "_id": "6108eb3c744be84c763f5d8b",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Colt .50 Beowulf Standard",
+    "_encyclopedia": "6643ecf874882999e95e926c",
+    "_parent": "b56c8cb2915c51873f5909ca",
+    "_items": [
+      {
+        "_id": "b56c8cb2915c51873f5909ca",
+        "_tpl": "6643ecf874882999e95e926c",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "b93de0239a35ca2ecf24e29a",
+        "_tpl": "55d4b9964bdc2d1d4e8b456e",
+        "parentId": "b56c8cb2915c51873f5909ca",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "968e085043146e0fb04f2c6d",
+        "_tpl": "6643ed867ca1c85e01d78c4a",
+        "parentId": "b56c8cb2915c51873f5909ca",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "4b0d9a5da6094fba6e6e23d3",
+        "_tpl": "6643edefd1f151dad20e840e",
+        "parentId": "b56c8cb2915c51873f5909ca",
+        "slotId": "mod_reciever"
+      },
+      {
+        "_id": "1f0ea7feaadc02dedd2c5d5a",
+        "_tpl": "6643eba54a3c851618b1c786",
+        "parentId": "4b0d9a5da6094fba6e6e23d3",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "224cc4499eb5dbcfb0fa895c",
+        "_tpl": "3be3bd563f7366f9e753d7ef",
+        "parentId": "1f0ea7feaadc02dedd2c5d5a",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "831b527b92cec84bbd3c5790",
+        "_tpl": "6643ed1864892fae7fa9df0b",
+        "parentId": "1f0ea7feaadc02dedd2c5d5a",
+        "slotId": "mod_gas_block"
+      },
+      {
+        "_id": "ab286f9c262d648ed26aad74",
+        "_tpl": "6643ed70bf869eb9f52881eb",
+        "parentId": "4b0d9a5da6094fba6e6e23d3",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "9e3c90290f2a9aa3a7c3d84e",
+        "_tpl": "5bc09a18d4351e003562b68e",
+        "parentId": "4b0d9a5da6094fba6e6e23d3",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "46129358b9e3965c20ede75d",
+        "_tpl": "5bc09a30d4351e00367fb7c8",
+        "parentId": "ab286f9c262d648ed26aad74",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "aab357a8f49f82aa57ba831f",
+        "_tpl": "5649be884bdc2d79388b4577",
+        "parentId": "b56c8cb2915c51873f5909ca",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "f17ffab666f3936e826f7184",
+        "_tpl": "55d4ae6c4bdc2d8b2f8b456e",
+        "parentId": "aab357a8f49f82aa57ba831f",
+        "slotId": "mod_stock_000"
+      },
+      {
+        "_id": "5641b44b4d73df551fd4b4b6",
+        "_tpl": "55d44fd14bdc2d962f8b456e",
+        "parentId": "b56c8cb2915c51873f5909ca",
+        "slotId": "mod_charge"
+      }
+    ]
+  }
+}

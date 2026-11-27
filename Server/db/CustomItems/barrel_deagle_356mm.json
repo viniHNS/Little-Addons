@@ -1,0 +1,76 @@
+{
+  "4e7da903f3067ae412c3f44f": {
+    "itemTplToClone": "668fe5f62a0f85eea407cc18",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "handbookPriceRoubles": 18900,
+    "fleaPriceRoubles": 24500,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "barrel_deagle_356mm_127x33.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.95,
+      "Width": 2,
+      "Height": 1,
+      "ExtraSizeLeft": 1,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExaminedByDefault": true,
+      "BackgroundColor": "blue",
+      "RarityPvE": "Rare",
+      "Ergonomics": -12,
+      "Recoil": -8,
+      "Accuracy": 4,
+      "CenterOfImpact": 0.11,
+      "Velocity": 12,
+      "Loudness": 0,
+      "HeatFactor": 0.92,
+      "CoolFactor": 0.98,
+      "DurabilityBurnModificator": 0.97,
+      "Durability": 100
+    },
+    "locales": {
+      "en": {
+        "name": "Desert Eagle .50 AE 356mm barrel",
+        "shortName": "DE 356mm",
+        "description": "A 356mm (14 inch) .50 AE barrel for the Mark XIX and L6 Desert Eagle pistols: the 152mm barrel with its rail stretched to the full length. It turns the pistol into a short carbine, with a longer sight radius, higher muzzle velocity and a steadier shot, at the cost of a lot of weight up front."
+      },
+      "po": {
+        "name": "Cano de 356mm .50 AE para Desert Eagle",
+        "shortName": "DE 356mm",
+        "description": "Um cano de 356 mm (14 polegadas) .50 AE para as pistolas Desert Eagle Mark XIX e L6: o cano de 152 mm com o trilho esticado até a ponta. Transforma a pistola numa carabina curta, com linha de mira maior, mais velocidade de boca e tiro mais firme, ao custo de muito peso na frente."
+      },
+      "ru": {
+        "name": "Ствол 356мм для Desert Eagle .50 AE",
+        "shortName": "DE 356мм",
+        "description": "Ствол .50 AE длиной 356мм (14 дюймов) для пистолетов Desert Eagle Mark XIX и L6: ствол 152мм с планкой, растянутой на всю длину. Превращает пистолет в короткий карабин: прицельная линия длиннее, начальная скорость пули выше, стрельба устойчивее, но спереди добавляется много веса."
+      }
+    },
+    "addtoModSlots": true,
+    "modSlot": [
+      "mod_barrel"
+    ],
+    "addtoTraders": true,
+    "traders": {
+      "58330581ace78e27b8b10cee": {
+        "3e21f7c28ebe284762edf335": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 999999,
+            "buyRestrictionMax": 3
+          },
+          "barters": [
+            {
+              "count": 34900,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

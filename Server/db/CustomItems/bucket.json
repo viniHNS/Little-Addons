@@ -1,0 +1,100 @@
+{
+  "6643ec99be9f66e44f001e8b": {
+    "itemTplToClone": "5c06c6a80db834001b735491",
+    "parentId": "5a341c4086f77401f2541505",
+    "handbookParentId": "5b47574386f77428ca22b330",
+    "handbookPriceRoubles": 28956,
+    "fleaPriceRoubles": 28956,
+    "overrideProperties": {
+      "Prefab": {
+        "path": "bucket.bundle",
+        "rcid": ""
+      },
+      "Weight": 3.1,
+      "Width": 2,
+      "Height": 2,
+      "BackgroundColor": "default",
+      "ItemSound": "gear_helmet",
+      "ExaminedByDefault": true,
+      "LootExperience": 20,
+      "ExamineExperience": 4,
+      "RepairCost": 130,
+      "RepairSpeed": 10,
+      "CanSellOnRagfair": true,
+      "CanRequireOnRagfair": true,
+      "DiscardLimit": -1,
+      "ConflictingItems": [
+        "60a7ad3a0c5cb24b0134664a",
+        "60a7ad2a2198820d95707a2e"
+      ],
+      "Slots": [],
+      "BlocksEarpiece": false,
+      "BlocksEyewear": false,
+      "BlocksHeadwear": false,
+      "BlocksFaceCover": false,
+      "Durability": 35,
+      "MaxDurability": 35,
+      "armorClass": "4",
+      "armorColliders": [
+        "HeadCommon",
+        "ParietalHead",
+        "Ears",
+        "Jaw"
+      ],
+      "armorPlateColliders": [],
+      "ArmorMaterial": "ArmoredSteel",
+      "ArmorType": "Heavy",
+      "BluntThroughput": 0.09,
+      "Indestructibility": 0.9,
+      "RicochetParams": {
+        "x": 0.9,
+        "y": 0.4,
+        "z": 75
+      },
+      "MaterialType": "Helmet",
+      "DeafStrength": "Low",
+      "BlindnessProtection": 0,
+      "FaceShieldComponent": true,
+      "FaceShieldMask": "Wide",
+      "HasHinge": false,
+      "speedPenaltyPercent": -7,
+      "mousePenalty": 0,
+      "weaponErgonomicPenalty": -20
+    },
+    "locales": {
+      "en": {
+        "name": "Rusty Bucket",
+        "shortName": "Bucket",
+        "description": "This helmet is so rusty, it's practically a colander. But don't worry, it's still perfectly good at stopping bullets. Well, most bullets. At least some of the time. Forged from the finest 10mm thick steel."
+      },
+      "po": {
+        "name": "Balde enferrujado",
+        "shortName": "Balde",
+        "description": "Este capacete está tão enferrujado que é praticamente uma peneira. Mas não se preocupe: ele ainda para balas muito bem. Bom, a maioria delas. Pelo menos às vezes. Forjado no mais fino aço de 10 mm de espessura."
+      },
+      "ru": {
+        "name": "Ржавое ведро",
+        "shortName": "Ведро",
+        "description": "Этот шлем настолько ржавый, что практически превратился в дуршлаг. Но не переживайте, пули он по-прежнему останавливает отлично. Ну, большинство пуль. По крайней мере, иногда. Выкован из лучшей стали толщиной 10 мм."
+      }
+    },
+    "addtoTraders": true,
+    "traders": {
+      "5c0647fdd443bc2504c2d371": {
+        "6643ec99be9f66e44f001e8b": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": false,
+            "stackObjectsCount": 999
+          },
+          "barters": [
+            {
+              "count": 28956,
+              "_tpl": "5449016a4bdc2d6f028b456f"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
